@@ -6,7 +6,8 @@
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- Player: [data-player] holds one <video>, an optional .play button and [role=tab] pickers.
-  // Each tab carries data-src, data-poster, data-title and data-ratio ("9 / 16"); the stage morphs to that shape.
+  // Each tab carries src, poster (tagged by the client editor), data-title and data-ratio ("9 / 16"); the stage morphs to that
+  // shape, then to the video's real shape once it loads (a reel the client swapped in may differ).
   // A canvas[data-glow] inside the section is painted with the picture (poster, then the live frames while it plays):
   // the page blurs it into an ambient light behind the screen. [data-watch="n"] anywhere on the page scrolls to the
   // player and starts tab n. ----------
@@ -23,6 +24,7 @@
     const setRatio = tab => { const [w, h] = (tab.dataset.ratio || '9/16').split('/'); sec.style.setProperty('--rw', w.trim()); sec.style.setProperty('--rh', h.trim()); };
     const start = () => { sec.classList.add('played'); video.controls = true; video.play().catch(() => {}); };
     sec.querySelector('.play')?.addEventListener('click', start);
+    video.addEventListener('loadedmetadata', () => { if (video.videoWidth && video.videoHeight) { sec.style.setProperty('--rw', video.videoWidth); sec.style.setProperty('--rh', video.videoHeight); } });
     video.addEventListener('playing', () => { sec.classList.add('playing'); if (g && !still && !loop) loop = requestAnimationFrame(tick); });
     ['pause', 'ended', 'emptied'].forEach(e => video.addEventListener(e, () => sec.classList.remove('playing')));
     new IntersectionObserver(([e]) => { if (!e.isIntersecting && !video.paused) video.pause(); }).observe(video);
@@ -31,9 +33,10 @@
       tabs.forEach(t => t.setAttribute('aria-selected', t === tab));
       setRatio(tab); label(tab);
       sec.dataset.current = tab.dataset.key || '';
-      if (video.getAttribute('src') !== tab.dataset.src) {
+      const src = tab.getAttribute('src'), poster = tab.getAttribute('poster');
+      if (video.getAttribute('src') !== src) {
         video.pause(); sec.classList.remove('played'); video.controls = false;
-        video.poster = tab.dataset.poster; video.src = tab.dataset.src; paintPoster(tab.dataset.poster);
+        video.poster = poster; video.src = src; paintPoster(poster);
       }
       if (autoplay) start();
     };
@@ -42,7 +45,7 @@
       pick(tab, true);
     }));
     const first = tabs.find(t => t.getAttribute('aria-selected') === 'true') || tabs[0];
-    if (first) { setRatio(first); label(first); sec.dataset.current = first.dataset.key || ''; paintPoster(first.dataset.poster); }
+    if (first) { setRatio(first); label(first); sec.dataset.current = first.dataset.key || ''; paintPoster(first.getAttribute('poster')); }
     document.querySelectorAll('[data-watch]').forEach(b => b.addEventListener('click', e => {
       e.preventDefault();
       sec.scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
@@ -50,7 +53,7 @@
     }));
   });
 
-  // ---------- Lightbox: every button inside [data-gallery]; the full-size file is the img's data-full (or src) ----------
+  // ---------- Lightbox: every button inside [data-gallery]; the full-size file is the widest srcset entry (or src) ----------
   const frames = [...document.querySelectorAll('[data-gallery] button')];
   if (frames.length) {
     const box = document.createElement('dialog');
@@ -60,7 +63,8 @@
     document.body.append(box);
     const big = box.querySelector('img');
     let at = 0;
-    const show = n => { at = (n + frames.length) % frames.length; const img = frames[at].querySelector('img'); big.src = img.dataset.full || img.currentSrc || img.src; big.alt = img.alt; };
+    const widest = img => { let best = null, bw = 0; (img.getAttribute('srcset') || '').split(',').forEach(c => { const [u, w] = c.trim().split(/\s+/); if (u && parseInt(w) > bw) { bw = parseInt(w); best = u; } }); return best || img.currentSrc || img.src; };
+    const show = n => { at = (n + frames.length) % frames.length; const img = frames[at].querySelector('img'); big.src = widest(img); big.alt = img.alt; };
     frames.forEach((f, n) => f.addEventListener('click', () => { show(n); box.showModal(); document.body.classList.add('locked'); }));
     box.addEventListener('close', () => document.body.classList.remove('locked'));
     box.querySelector('.lb-prev').addEventListener('click', () => show(at - 1));

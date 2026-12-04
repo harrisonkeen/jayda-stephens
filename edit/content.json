@@ -1,0 +1,812 @@
+{
+  "version": 1,
+  "slots": {
+    "reel-1": {
+      "src": "assets/video/the-passenger.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/r4/passenger.jpg",
+        "srcset": []
+      },
+      "duration": 52,
+      "captions": {
+        "title": "The Passenger",
+        "type": "Short film"
+      },
+      "link": null
+    },
+    "reel-2": {
+      "src": "assets/new/video/reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/new/video/reel.jpg",
+        "srcset": []
+      },
+      "duration": 124,
+      "captions": {
+        "title": "Demo reel",
+        "type": "Demo reel"
+      },
+      "link": null
+    },
+    "reel-3": {
+      "src": "assets/new/video/mean-girl.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/new/video/mean-girl.jpg",
+        "srcset": []
+      },
+      "duration": 122,
+      "captions": {
+        "title": "Mean Girl",
+        "type": "Scene reel"
+      },
+      "link": null
+    },
+    "reel-4": {
+      "src": "assets/r4/dupont.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/r4/dupont.jpg",
+        "srcset": []
+      },
+      "duration": 31,
+      "captions": {
+        "title": "duPont Registry",
+        "type": "Commercial"
+      },
+      "link": null
+    },
+    "feat-1": {
+      "src": "assets/posters/every-year-480.webp",
+      "srcset": [
+        [
+          "assets/posters/every-year-480.webp",
+          480
+        ],
+        [
+          "assets/posters/every-year.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1778,
+      "alt": "Every Year After poster, Prime Video",
+      "poster": null,
+      "captions": {
+        "title": "Every Year After",
+        "meta": "Prime Video · 2026"
+      },
+      "link": "https://www.imdb.com/title/tt33055254/"
+    },
+    "feat-2": {
+      "src": "assets/posters/tron-480.webp",
+      "srcset": [
+        [
+          "assets/posters/tron-480.webp",
+          480
+        ],
+        [
+          "assets/posters/tron.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1479,
+      "alt": "Tron: Ares poster",
+      "poster": null,
+      "captions": {
+        "title": "Tron: Ares",
+        "meta": "Feature film · 2025"
+      },
+      "link": "https://www.imdb.com/title/tt6604188/"
+    },
+    "feat-3": {
+      "src": "assets/posters/mr-mafia-480.webp",
+      "srcset": [
+        [
+          "assets/posters/mr-mafia-480.webp",
+          480
+        ],
+        [
+          "assets/posters/mr-mafia.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1333,
+      "alt": "This Time I Choose Mr. Mafia poster",
+      "poster": null,
+      "captions": {
+        "title": "This Time I Choose Mr. Mafia",
+        "meta": "Series · 2025"
+      },
+      "link": "https://www.imdb.com/title/tt38839274/"
+    },
+    "feat-4": {
+      "src": "assets/posters/step-aside-480.webp",
+      "srcset": [
+        [
+          "assets/posters/step-aside-480.webp",
+          480
+        ],
+        [
+          "assets/posters/step-aside.webp",
+          778
+        ]
+      ],
+      "width": 778,
+      "height": 1080,
+      "alt": "Step Aside! The Chairman Is Here poster",
+      "poster": null,
+      "captions": {
+        "title": "Step Aside! The Chairman Is Here",
+        "meta": "Series · 2026"
+      },
+      "link": "https://www.imdb.com/title/tt41214319/"
+    },
+    "feat-5": {
+      "src": "assets/posters/tides-480.webp",
+      "srcset": [
+        [
+          "assets/posters/tides-480.webp",
+          480
+        ],
+        [
+          "assets/posters/tides.webp",
+          1000
+        ]
+      ],
+      "width": 1000,
+      "height": 1344,
+      "alt": "Tides of Desire poster",
+      "poster": null,
+      "captions": {
+        "title": "Tides of Desire",
+        "meta": "Series · 2025"
+      },
+      "link": "https://www.imdb.com/title/tt37929621/"
+    },
+    "photo-1": {
+      "src": "assets/new/hs-tank-900.webp",
+      "srcset": [
+        [
+          "assets/new/hs-tank-480.webp",
+          480
+        ],
+        [
+          "assets/new/hs-tank-900.webp",
+          900
+        ],
+        [
+          "assets/new/hs-tank.webp",
+          1291
+        ]
+      ],
+      "width": 1291,
+      "height": 1613,
+      "alt": "Jayda Stephens headshot in a white tank top, warm light",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-2": {
+      "src": "assets/new/hs-navy-900.webp",
+      "srcset": [
+        [
+          "assets/new/hs-navy-480.webp",
+          480
+        ],
+        [
+          "assets/new/hs-navy-900.webp",
+          900
+        ],
+        [
+          "assets/new/hs-navy.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 1911,
+      "alt": "Jayda Stephens headshot in a navy top",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-3": {
+      "src": "assets/new/hs-shoulder-bw-900.webp",
+      "srcset": [
+        [
+          "assets/new/hs-shoulder-bw-480.webp",
+          480
+        ],
+        [
+          "assets/new/hs-shoulder-bw-900.webp",
+          900
+        ],
+        [
+          "assets/new/hs-shoulder-bw.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 1935,
+      "alt": "Jayda Stephens over-the-shoulder portrait, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-4": {
+      "src": "assets/new/front-900.webp",
+      "srcset": [
+        [
+          "assets/new/front-480.webp",
+          480
+        ],
+        [
+          "assets/new/front-900.webp",
+          900
+        ],
+        [
+          "assets/new/front.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 1687,
+      "alt": "Jayda Stephens digital, hair back, facing camera",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-5": {
+      "src": "assets/new/hs-shoulder-900.webp",
+      "srcset": [
+        [
+          "assets/new/hs-shoulder-480.webp",
+          480
+        ],
+        [
+          "assets/new/hs-shoulder-900.webp",
+          900
+        ],
+        [
+          "assets/new/hs-shoulder.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 1935,
+      "alt": "Jayda Stephens looking over her shoulder",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-6": {
+      "src": "assets/photos/hands-900.webp",
+      "srcset": [
+        [
+          "assets/photos/hands-480.webp",
+          480
+        ],
+        [
+          "assets/photos/hands-900.webp",
+          900
+        ],
+        [
+          "assets/photos/hands.webp",
+          1373
+        ]
+      ],
+      "width": 1373,
+      "height": 1717,
+      "alt": "Jayda Stephens close-up, hands at her temples",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-7": {
+      "src": "assets/new/hs-tank-bw-900.webp",
+      "srcset": [
+        [
+          "assets/new/hs-tank-bw-480.webp",
+          480
+        ],
+        [
+          "assets/new/hs-tank-bw-900.webp",
+          900
+        ],
+        [
+          "assets/new/hs-tank-bw.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 1935,
+      "alt": "Jayda Stephens headshot, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-8": {
+      "src": "assets/new/profile-900.webp",
+      "srcset": [
+        [
+          "assets/new/profile-480.webp",
+          480
+        ],
+        [
+          "assets/new/profile-900.webp",
+          900
+        ],
+        [
+          "assets/new/profile.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 1705,
+      "alt": "Jayda Stephens in profile, hair in a ponytail",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-9": {
+      "src": "assets/new/jeans-900.webp",
+      "srcset": [
+        [
+          "assets/new/jeans-480.webp",
+          480
+        ],
+        [
+          "assets/new/jeans-900.webp",
+          900
+        ],
+        [
+          "assets/new/jeans.webp",
+          1289
+        ]
+      ],
+      "width": 1289,
+      "height": 1709,
+      "alt": "Jayda Stephens digital in a black top and jeans",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-10": {
+      "src": "assets/photos/laugh-bw-900.webp",
+      "srcset": [
+        [
+          "assets/photos/laugh-bw-480.webp",
+          480
+        ],
+        [
+          "assets/photos/laugh-bw-900.webp",
+          900
+        ],
+        [
+          "assets/photos/laugh-bw.webp",
+          1080
+        ]
+      ],
+      "width": 1080,
+      "height": 1350,
+      "alt": "Jayda Stephens laughing, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-11": {
+      "src": "assets/photos/hs-white-900.webp",
+      "srcset": [
+        [
+          "assets/photos/hs-white-480.webp",
+          480
+        ],
+        [
+          "assets/photos/hs-white-900.webp",
+          900
+        ],
+        [
+          "assets/photos/hs-white.webp",
+          1440
+        ]
+      ],
+      "width": 1440,
+      "height": 1919,
+      "alt": "Jayda Stephens headshot in a white tank, hair down",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-12": {
+      "src": "assets/photos/leather.webp",
+      "srcset": [
+        [
+          "assets/photos/leather-480.webp",
+          480
+        ],
+        [
+          "assets/photos/leather.webp",
+          644
+        ]
+      ],
+      "width": 644,
+      "height": 805,
+      "alt": "Jayda Stephens in a black leather jacket",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-1": {
+      "src": "assets/new/set-love-900.webp",
+      "srcset": [
+        [
+          "assets/new/set-love-480.webp",
+          480
+        ],
+        [
+          "assets/new/set-love-900.webp",
+          900
+        ],
+        [
+          "assets/new/set-love.webp",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 900,
+      "alt": "Jayda Stephens laughing on set beside a wall of photos, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-2": {
+      "src": "assets/new/bts-phone-900.webp",
+      "srcset": [
+        [
+          "assets/new/bts-phone-480.webp",
+          480
+        ],
+        [
+          "assets/new/bts-phone-900.webp",
+          900
+        ],
+        [
+          "assets/new/bts-phone.webp",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 900,
+      "alt": "Jayda Stephens on set between setups, looking into the lens, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-3": {
+      "src": "assets/new/set-couch-900.webp",
+      "srcset": [
+        [
+          "assets/new/set-couch-480.webp",
+          480
+        ],
+        [
+          "assets/new/set-couch-900.webp",
+          900
+        ],
+        [
+          "assets/new/set-couch.webp",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 900,
+      "alt": "Jayda Stephens in a living-room scene, camera rolling, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-4": {
+      "src": "assets/new/bts-laugh-900.webp",
+      "srcset": [
+        [
+          "assets/new/bts-laugh-480.webp",
+          480
+        ],
+        [
+          "assets/new/bts-laugh-900.webp",
+          900
+        ],
+        [
+          "assets/new/bts-laugh.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 726,
+      "alt": "Jayda Stephens on set, between takes, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-5": {
+      "src": "assets/new/set-night-900.webp",
+      "srcset": [
+        [
+          "assets/new/set-night-480.webp",
+          480
+        ],
+        [
+          "assets/new/set-night-900.webp",
+          900
+        ],
+        [
+          "assets/new/set-night.webp",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 900,
+      "alt": "Jayda Stephens holding a microphone in a night scene at the football field, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-6": {
+      "src": "assets/new/bts-courtyard-900.webp",
+      "srcset": [
+        [
+          "assets/new/bts-courtyard-480.webp",
+          480
+        ],
+        [
+          "assets/new/bts-courtyard-900.webp",
+          900
+        ],
+        [
+          "assets/new/bts-courtyard.webp",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 900,
+      "alt": "Jayda Stephens on set, crew framing a courtyard scene, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-7": {
+      "src": "assets/new/bts-fistbump-900.webp",
+      "srcset": [
+        [
+          "assets/new/bts-fistbump-480.webp",
+          480
+        ],
+        [
+          "assets/new/bts-fistbump-900.webp",
+          900
+        ],
+        [
+          "assets/new/bts-fistbump.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 726,
+      "alt": "Jayda Stephens on set, a fist bump before the take, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "bts-8": {
+      "src": "assets/new/bts-field-900.webp",
+      "srcset": [
+        [
+          "assets/new/bts-field-480.webp",
+          480
+        ],
+        [
+          "assets/new/bts-field-900.webp",
+          900
+        ],
+        [
+          "assets/new/bts-field.webp",
+          1290
+        ]
+      ],
+      "width": 1290,
+      "height": 726,
+      "alt": "Jayda Stephens on set, a scene at the football field, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    }
+  },
+  "credits": [
+    {
+      "heading": "Television",
+      "rows": [
+        {
+          "title": "Every Year After",
+          "role": "Attractive Young Woman",
+          "detail": "Prime Video",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt33055254/"
+        }
+      ]
+    },
+    {
+      "heading": "Film",
+      "rows": [
+        {
+          "title": "Tron: Ares",
+          "role": "Bodyguard #3 (uncredited)",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt6604188/"
+        }
+      ]
+    },
+    {
+      "heading": "Series",
+      "rows": [
+        {
+          "title": "Love and Fortune",
+          "role": "Fortune",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt50339051/"
+        },
+        {
+          "title": "My Gynecologist Lover",
+          "role": "Sarah Donovan",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt44523497/"
+        },
+        {
+          "title": "Wannabe, Get Out of My First Class!",
+          "role": "Anna",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt42958508/"
+        },
+        {
+          "title": "Found My Daddy at the Construction Site",
+          "role": "Jada Mendez",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt42469865/"
+        },
+        {
+          "title": "Mutual Redemption with the Mafia Boss",
+          "role": "Connie",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt41353349/"
+        },
+        {
+          "title": "Step Aside! The Chairman Is Here",
+          "role": "Ellie",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt41214319/"
+        },
+        {
+          "title": "All You Need Is Love",
+          "role": "Marge",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt40574330/"
+        },
+        {
+          "title": "Her Last Tear",
+          "role": "Brianna Williams",
+          "year": "2026",
+          "link": "https://www.imdb.com/title/tt39307506/"
+        },
+        {
+          "title": "Heiress's Ballet Revenge",
+          "role": "Lady Giselle",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt39293187/"
+        },
+        {
+          "title": "The Royal Bride's Mistake",
+          "role": "Duchess Alice Van Der Erinberg / Ally",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt39834787/"
+        },
+        {
+          "title": "Mommy Why Does Daddy Hate Me",
+          "role": "Sophia Clarke / Isabel Frost",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt39176076/"
+        },
+        {
+          "title": "Victorian Heiress Survival Guide",
+          "role": "Genevieve Carroway",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt39137698/"
+        },
+        {
+          "title": "This Time I Choose Mr. Mafia",
+          "role": "Stella Hart",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt38839274/"
+        },
+        {
+          "title": "Tides of Desire",
+          "role": "Sierra",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt37929621/"
+        },
+        {
+          "title": "Don't Mess with the Billionaire Mother",
+          "role": "Emily Howard",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt37593972/"
+        },
+        {
+          "title": "The Billionaire Heiress's Ex-Ectomy",
+          "role": "Emily Carter",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt37499846/"
+        },
+        {
+          "title": "Swallow Me Whole",
+          "role": "Mandy",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt37049153/"
+        },
+        {
+          "title": "The Heiress's Blind Love",
+          "role": "Grace Harrison",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt37021685/"
+        },
+        {
+          "title": "Marrying My CEO Ex with Our Baby",
+          "role": "Emma",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt37231510/"
+        },
+        {
+          "title": "My Heart Dies from Home",
+          "role": "Charlotte Walker",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt35844624/"
+        },
+        {
+          "title": "Love After Layoffs",
+          "role": "Kasey",
+          "year": "2025",
+          "link": "https://www.imdb.com/title/tt35474226/"
+        },
+        {
+          "title": "It's Meant to Be",
+          "role": "Sylvia",
+          "year": "2024",
+          "link": "https://www.imdb.com/title/tt33796556/"
+        },
+        {
+          "title": "Our Dirty Little Secrets",
+          "role": "Daphne",
+          "year": "2024",
+          "link": "https://www.imdb.com/title/tt33362997/"
+        },
+        {
+          "title": "My Poor Ex-Wife Is a Heiress",
+          "role": "Crystal Brown",
+          "year": "2024",
+          "link": "https://www.imdb.com/title/tt33083670/"
+        }
+      ]
+    },
+    {
+      "heading": "Coming soon",
+      "rows": [
+        {
+          "title": "Untitled Fear Factor microseries",
+          "detail": "FOX & Endemol Shine · My Drama",
+          "year": "Soon",
+          "link": "https://deadline.com/2026/10/fear-factor-spinoff-vertical-scripted-series-fox-my-drama-1237206258/"
+        }
+      ]
+    }
+  ]
+}

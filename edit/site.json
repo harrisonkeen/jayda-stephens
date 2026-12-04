@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "id": "reel-1",
+      "label": "Reel 1",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Reel title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Type (Short film, Demo reel…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-2",
+      "label": "Reel 2",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Reel title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Type (Short film, Demo reel…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-3",
+      "label": "Reel 3",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Reel title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Type (Short film, Demo reel…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "reel-4",
+      "label": "Reel 4",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Reel title",
+          "max": 40
+        },
+        {
+          "id": "type",
+          "label": "Type (Short film, Demo reel…)",
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "feat-1",
+      "label": "Now showing 1",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        480
+      ],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Network or type · Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "feat-2",
+      "label": "Now showing 2",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        480
+      ],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Network or type · Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "feat-3",
+      "label": "Now showing 3",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        480
+      ],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Network or type · Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "feat-4",
+      "label": "Now showing 4",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        480
+      ],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Network or type · Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "feat-5",
+      "label": "Now showing 5",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        480
+      ],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Network or type · Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "photo-1",
+      "label": "Photo 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-2",
+      "label": "Photo 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-3",
+      "label": "Photo 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-4",
+      "label": "Photo 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-5",
+      "label": "Photo 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-6",
+      "label": "Photo 6",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-7",
+      "label": "Photo 7",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-8",
+      "label": "Photo 8",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-9",
+      "label": "Photo 9",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-10",
+      "label": "Photo 10",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-11",
+      "label": "Photo 11",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-12",
+      "label": "Photo 12",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-1",
+      "label": "Behind the scenes 1",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-2",
+      "label": "Behind the scenes 2",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-3",
+      "label": "Behind the scenes 3",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-4",
+      "label": "Behind the scenes 4",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-5",
+      "label": "Behind the scenes 5",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-6",
+      "label": "Behind the scenes 6",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-7",
+      "label": "Behind the scenes 7",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "bts-8",
+      "label": "Behind the scenes 8",
+      "kind": "image",
+      "orientation": "landscape",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    }
+  ],
+  "credits": {
+    "fields": [
+      {
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "id": "role",
+        "label": "Role"
+      },
+      {
+        "id": "detail",
+        "label": "Network or company (optional)"
+      },
+      {
+        "id": "year",
+        "label": "Year"
+      },
+      {
+        "id": "link",
+        "label": "Link, e.g. the IMDb page (optional)"
+      }
+    ],
+    "heading": "<div class=\"bill\" data-h=\"{heading}\"><h3>{heading}</h3><ul>",
+    "row": "<li>{#link}<a href=\"{link}\" rel=\"noopener\">{/link}<b>{title}</b><span>{#role}{role} · {/role}{#detail}{detail} · {/detail}{year}</span>{#link}</a>{/link}</li>",
+    "group": "{heading}{first}{rest}</ul></div>",
+    "columns": null,
+    "column": null,
+    "joiner": "\n        ",
+    "rowJoiner": ""
+  }
+}
