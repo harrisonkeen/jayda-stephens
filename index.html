@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en" data-say="d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jayda Stephens — Actor</title>
+<meta name="description" content="Jayda Stephens, actor based in Vancouver. Reels, featured work, Best Actress (Microdrama) at Vertical Festival 2026, photos and screen credits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Locked from round 6: Package 1 hero + footer; Package 2 reels, Now showing, Photo call, In her words, Filmography, Follow along.
+     Order: hero, reels, Now showing, photos, quote, credits, socials, footer. -->
+<style>
+  :root {
+    --black: #14100d;
+    --choc: #271b13;
+    --umber: #3b2a1d;
+    --cream: #f1e7d6;
+    --dim: rgba(241, 231, 214, .7);
+    --faint: rgba(241, 231, 214, .14);
+    --tan: #d4a676;        /* clickables only */
+    --bulb: #f4d39d;
+    --gutter: clamp(16px, 5vw, 80px);
+    --display: "Cormorant Garamond", Georgia, serif;
+    --ui: "Albert Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--black); color: var(--cream); -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { margin: 0; font: 400 16px/1.6 var(--ui); background: var(--black); overflow-x: clip; }
+  body.locked { overflow: hidden; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--tan); outline-offset: 3px; }
+  .sec { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+  .sec-head { text-align: center; margin-bottom: clamp(36px, 5vw, 60px); }
+  .sec-head p { margin: 0 0 14px; font: 700 12px/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--tan); }
+  .sec-head h2 { margin: 0; font: 600 clamp(40px, 5.4vw, 72px)/1 var(--display); letter-spacing: .04em; text-transform: uppercase; }
+  .sec-head h2::after { content: ""; display: block; width: 64px; height: 1px; margin: 22px auto 0; background: var(--tan); opacity: .6; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 26px; border-radius: 2px; font: 700 14px/1 var(--ui); letter-spacing: .06em; text-decoration: none; border: 1px solid var(--tan); cursor: pointer; transition: background .2s, transform .2s; }
+  .btn svg { width: 12px; height: 12px; }
+  .btn.tan { background: var(--tan); color: #1f140c; }
+  .btn.tan:hover { transform: translateY(-2px); }
+  .btn.line { color: var(--cream); background: rgba(20, 16, 13, .35); backdrop-filter: blur(4px); }
+  .btn.line:hover { background: rgba(212, 166, 118, .14); }
+
+  /* ================= HERO: the trailer ================= */
+  .hero { position: relative; height: var(--screen, 100svh); min-height: 600px; max-height: 1100px; overflow: hidden; isolation: isolate; background: #000;
+    display: grid; place-items: center; text-align: center; }
+  .hero video, .hero .poster-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; z-index: -2; pointer-events: none; }
+  .hero video::-webkit-media-controls, .hero video::-webkit-media-controls-enclosure, .hero video::-webkit-media-controls-panel,
+  .hero video::-webkit-media-controls-start-playback-button, .hero video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; opacity: 0; }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: -1;
+    background: radial-gradient(70% 60% at 50% 52%, rgba(20, 12, 6, .28), rgba(14, 9, 5, .78)), linear-gradient(rgba(58, 36, 18, .25), rgba(58, 36, 18, .25)); }
+  .hero::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: .1; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .bar { position: absolute; left: 0; right: 0; height: 50%; background: #000; z-index: 4; pointer-events: none; transform: scaleY(.12); }
+  .bar.t { top: 0; transform-origin: top; } .bar.b { bottom: 0; transform-origin: bottom; }
+  .nav { position: absolute; z-index: 6; top: 0; left: 0; right: 0; height: 6%; min-height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(16px, 3vw, 44px); }
+  .nav b { font: 700 18px/1 var(--display); letter-spacing: .14em; }
+  .nav div { display: flex; gap: clamp(14px, 2vw, 30px); }
+  .nav a { padding: 14px 4px; font: 600 13px/1 var(--ui); letter-spacing: .06em; text-decoration: none; opacity: .8; }
+  .nav a:hover { opacity: 1; color: var(--tan); }
+  .titles { position: relative; z-index: 5; padding: 0 20px; }
+  .starring { margin: 0 0 clamp(10px, 1.6vw, 18px); font: 500 italic clamp(20px, 2vw, 26px)/1 var(--display); color: var(--cream); text-shadow: 0 2px 14px rgba(0, 0, 0, .8); }
+  .hero h1 { margin: 0; font: 600 clamp(44px, 8vw, 118px)/1 var(--display); letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; text-shadow: 0 4px 40px rgba(0, 0, 0, .6); }
+  .as { position: relative; margin: clamp(16px, 2vw, 24px) auto 0; height: 3.3em; max-width: 92vw; font-size: clamp(18px, 1.9vw, 24px); }
+  .as span { position: absolute; inset: 0; display: grid; align-content: start; justify-items: center; gap: 6px; }
+  .as i { font: 500 italic 1.25em/1.1 var(--display); color: var(--bulb); text-shadow: 0 2px 14px rgba(0, 0, 0, .85); }
+  .as small { font: 700 12px/1.3 var(--ui); letter-spacing: .26em; text-transform: uppercase; color: var(--cream); opacity: .82; text-shadow: 0 1px 10px rgba(0, 0, 0, .9); }
+  .js .as span.out { animation: asout .5s both; } .js .as span.in { animation: asin .7s both; }
+  @keyframes asout { to { opacity: 0; filter: blur(5px); } }
+  @keyframes asin { from { opacity: 0; filter: blur(5px); } }
+  .cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(22px, 2.6vw, 34px); }
+  .js .bar { animation: part 1.5s .1s cubic-bezier(.7, 0, .2, 1) both; }
+  @keyframes part { from { transform: scaleY(1); } }
+  .js .starring { animation: fade 1s .5s both; }
+  .js .hero h1 { animation: title 1.6s .7s cubic-bezier(.2, .7, .2, 1) both; }
+  @keyframes title { from { opacity: 0; transform: scale(1.1); filter: blur(8px); } }
+  .js .as { animation: fade .9s 1.7s both; }
+  .js .cta { animation: fade .9s 2.1s both; } .js .nav { animation: fade 1s 2.5s both; }
+  @keyframes fade { from { opacity: 0; } }
+
+  /* ================= Now showing: her five picks, one-sheets in bulb-lit frames ================= */
+  .lobby { position: relative; background: var(--black); padding: clamp(80px, 11vw, 140px) 0; overflow: hidden; isolation: isolate; }
+  .lobby::before { content: ""; position: absolute; inset: 35% -10% -10%; z-index: -1; background: radial-gradient(50% 55% at 50% 100%, rgba(244, 211, 157, .09), transparent 72%); }
+  .lobby .sec { max-width: 1400px; }
+  .sheets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(14px, 1.8vw, 28px); align-items: start; }
+  .sheet a { display: block; text-decoration: none; }
+  .frame { position: relative; padding: 13px; border-radius: 4px; background-color: var(--choc);
+    background-image: radial-gradient(circle at center, var(--bulb) 0 1.9px, rgba(244, 211, 157, .25) 2.6px, transparent 4.3px); background-size: 13px 13px; background-repeat: round;
+    box-shadow: inset 0 0 0 1px rgba(212, 166, 118, .3), 0 30px 70px rgba(0, 0, 0, .5); transition: filter .6s, transform .4s, box-shadow .4s; filter: brightness(.86); }
+  .js .lobby:not(.in) .frame { filter: brightness(.25); }
+  .js .lobby .sheet:nth-child(2) .frame { transition-delay: .12s; } .js .lobby .sheet:nth-child(3) .frame { transition-delay: .24s; }
+  .js .lobby .sheet:nth-child(4) .frame { transition-delay: .36s; } .js .lobby .sheet:nth-child(5) .frame { transition-delay: .48s; }
+  .js .lobby.in .frame { transition-duration: 1.1s, .4s, .4s; }
+  .sheet a:hover .frame { filter: brightness(1.08); transform: translateY(-6px); transition-delay: 0s; box-shadow: inset 0 0 0 1px rgba(212, 166, 118, .5), 0 40px 80px rgba(0, 0, 0, .6), 0 0 60px rgba(244, 211, 157, .14); }
+  .one { position: relative; aspect-ratio: 2 / 3; overflow: hidden; background: #130d09; box-shadow: 0 0 0 1px rgba(0, 0, 0, .6); }
+  .one img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s; }
+  .sheet a:hover .one img { transform: scale(1.03); }
+  .cap { margin-top: 18px; text-align: center; }
+  .cap h3 { margin: 0; font: 600 clamp(19px, 1.6vw, 23px)/1.12 var(--display); text-wrap: balance; }
+  .cap p { margin: 6px 0 0; font: 500 13px/1.4 var(--ui); color: var(--dim); }
+  .cap p b { color: var(--tan); font-weight: 700; }
+  .cap .won { display: inline-block; margin-top: 8px; font: 700 10.5px/1.3 var(--ui); letter-spacing: .16em; text-transform: uppercase; color: var(--bulb); }
+
+  /* ================= The reels: a small theatre lit by the picture ================= */
+  .theatre { position: relative; overflow: hidden; isolation: isolate; background: #0d0907; padding: clamp(80px, 10vw, 130px) 0 clamp(70px, 9vw, 110px); }
+  .theatre canvas[data-glow] { position: absolute; z-index: -2; left: 50%; top: 46%; width: min(1500px, 130vw); height: 90%; translate: -50% -50%; filter: blur(90px) sepia(.4) saturate(1.4); opacity: .4; transition: opacity 1.2s; }
+  .theatre.playing canvas[data-glow] { opacity: .66; }
+  .theatre::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(55% 60% at 50% 48%, transparent 30%, rgba(13, 9, 7, .9) 85%), linear-gradient(rgba(13, 9, 7, .85), transparent 22%, transparent 80%, rgba(13, 9, 7, .95)); }
+  .drape { position: absolute; top: 0; bottom: 0; z-index: 3; width: clamp(54px, 10vw, 180px); pointer-events: none;
+    background: repeating-linear-gradient(90deg, rgba(0, 0, 0, .6), rgba(0, 0, 0, 0) 16px, rgba(255, 220, 180, .07) 24px, rgba(0, 0, 0, 0) 32px, rgba(0, 0, 0, .6) 46px), linear-gradient(#3b2718, #1a110b 70%);
+    transition: transform 2s cubic-bezier(.7, 0, .2, 1); }
+  .drape.l { left: 0; transform-origin: left; -webkit-mask-image: linear-gradient(90deg, #000 55%, transparent); mask-image: linear-gradient(90deg, #000 55%, transparent); }
+  .drape.r { right: 0; transform-origin: right; -webkit-mask-image: linear-gradient(270deg, #000 55%, transparent); mask-image: linear-gradient(270deg, #000 55%, transparent); }
+  .js .theatre:not(.in) .drape { transform: scaleX(4.2); }
+  .theatre .sec { position: relative; z-index: 2; }
+  .house { display: grid; justify-items: center; gap: clamp(30px, 4vw, 48px); }
+  .screen { position: relative; max-width: 100%; padding: 14px; border-radius: 6px; background-color: var(--choc);
+    background-image: radial-gradient(circle at center, var(--bulb) 0 2px, rgba(244, 211, 157, .25) 3px, transparent 4.5px); background-size: 14px 14px; background-repeat: round;
+    box-shadow: inset 0 0 0 1px rgba(212, 166, 118, .35), 0 50px 120px rgba(0, 0, 0, .7), 0 0 90px rgba(244, 211, 157, .1); }
+  /* the picture morphs to each reel's shape: wide for The Passenger, tall for the vertical reels */
+  .pic { --h: min(560px, calc(var(--screen, 100svh) * .6)); position: relative; aspect-ratio: var(--rw, 886) / var(--rh, 1920);
+    width: min(calc(var(--h) * var(--rw, 886) / var(--rh, 1920)), calc(100vw - 2 * var(--gutter) - 28px)); background: #000; overflow: hidden; border-radius: 2px; transition: width .7s cubic-bezier(.6, 0, .2, 1); }
+  .pic video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pic .play { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; border-radius: 50%; border: 0; cursor: pointer; background: var(--tan); color: #1f140c; display: grid; place-items: center; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); transition: transform .2s; }
+  .pic .play:hover { transform: scale(1.06); }
+  .pic .play svg { width: 26px; height: 26px; margin-left: 5px; }
+  .played .pic .play { display: none; }
+  .now-playing { margin: -14px 0 0; font: 600 italic clamp(22px, 2.2vw, 30px)/1 var(--display); color: var(--cream); }
+  .picks { display: grid; grid-template-columns: repeat(4, minmax(0, 190px)); justify-content: center; gap: clamp(14px, 2vw, 28px); width: 100%; }
+  .pick { padding: 0; border: 0; background: none; cursor: pointer; text-align: center; }
+  .pick .th { position: relative; display: block; aspect-ratio: 3 / 4; padding: 8px; border-radius: 4px; background-color: var(--choc);
+    background-image: radial-gradient(circle at center, var(--bulb) 0 1.5px, rgba(244, 211, 157, .2) 2.3px, transparent 3.4px); background-size: 10px 10px; background-repeat: round;
+    box-shadow: inset 0 0 0 1px rgba(212, 166, 118, .25), 0 24px 60px rgba(0, 0, 0, .55); filter: brightness(.55) saturate(.6); transition: filter .5s, transform .4s; }
+  .pick img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+  .pick:hover .th { filter: brightness(.85) saturate(.9); transform: translateY(-4px); }
+  .pick[aria-selected="true"] .th { filter: none; box-shadow: inset 0 0 0 1px rgba(212, 166, 118, .5), 0 24px 60px rgba(0, 0, 0, .55), 0 0 50px rgba(244, 211, 157, .22); }
+  .pick b { display: block; margin-top: 14px; font: 600 italic clamp(21px, 1.9vw, 27px)/1.05 var(--display); }
+  .pick small { display: block; margin-top: 8px; font: 700 11px/1.3 var(--ui); letter-spacing: .18em; text-transform: uppercase; color: var(--dim); font-variant-numeric: tabular-nums; }
+  .pick[aria-selected="true"] small { color: var(--tan); }
+
+  /* ================= Honours: her laurels, under the reels ================= */
+  .honours { position: relative; background: #0d0907; padding: 0 0 clamp(70px, 8vw, 100px); text-align: center; }
+  .laurels { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: clamp(20px, 5vw, 90px); }
+  .wreath { display: inline-flex; align-items: center; color: var(--bulb); }
+  .wreath svg { height: clamp(150px, 13vw, 184px); width: auto; aspect-ratio: 100 / 160; overflow: visible; flex: none; filter: drop-shadow(0 2px 12px rgba(0, 0, 0, .5)); }
+  .wreath svg.r { transform: scaleX(-1); }
+  .wreath .stem { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
+  .wreath .leaf { fill: currentColor; transform-box: fill-box; transform-origin: 0% 50%; }
+  .wreath p { margin: 0 -18px; display: grid; justify-items: center; gap: 6px; max-width: 250px; }
+  .wreath small { font: 700 10.5px/1.3 var(--ui); letter-spacing: .24em; text-transform: uppercase; color: var(--cream); }
+  .wreath em { font: 600 italic clamp(22px, 2vw, 28px)/1.05 var(--display); color: var(--cream); text-wrap: balance; }
+  .wreath strong { font: 700 11px/1.35 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--bulb); text-wrap: balance; }
+  .wreath.nom { color: rgba(244, 211, 157, .62); }
+  .wreath.nom svg { height: clamp(128px, 11vw, 156px); }
+  .wreath.nom em { font-size: clamp(19px, 1.6vw, 22px); }
+  .js .wreath:not(.in) .stem { stroke-dashoffset: 1; }
+  .js .wreath .stem { stroke-dasharray: 1; transition: stroke-dashoffset 1.1s cubic-bezier(.45, .1, .3, 1); }
+  .js .wreath:not(.in) .leaf { transform: scale(0); opacity: 0; }
+  .js .wreath .leaf { transition: transform .45s cubic-bezier(.3, 1.5, .5, 1), opacity .3s; transition-delay: calc(.3s + var(--i) * 45ms); }
+  .js .wreath:not(.in) p { opacity: 0; }
+  .js .wreath p { transition: opacity .9s .9s; }
+
+  /* ================= Photo call ================= */
+  .photocall { position: relative; background: var(--choc); padding: clamp(80px, 11vw, 140px) 0; isolation: isolate; }
+  .photocall::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .032;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='80'%3E%3Ctext x='30' y='34' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23d4a676' text-anchor='middle'%3EJS%3C/text%3E%3Ctext x='90' y='74' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23d4a676' text-anchor='middle'%3EJS%3C/text%3E%3C/svg%3E"); }
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1.2vw, 16px); }
+  .grid button, .bts button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; overflow: hidden; border-radius: 3px; }
+  .grid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; transition: transform .5s, filter .5s; }
+  .grid button:hover img, .bts button:hover img { transform: scale(1.03); }
+  .bts-title { margin: clamp(56px, 7vw, 90px) 0 20px; text-align: center; font: 600 italic 30px/1.1 var(--display); }
+  .bts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1.2vw, 16px); }
+  .bts img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; filter: grayscale(1) sepia(.16); transition: transform .5s; }
+
+  /* ================= In her words: the quote beside her, never over her face ================= */
+  .words { position: relative; background: var(--black); overflow: hidden; isolation: isolate; }
+  .words-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); min-height: min(88vh, 860px); }
+  .words .shot { position: relative; overflow: hidden; order: 2; }
+  .words .shot img { position: absolute; inset: -8% 0; width: 100%; height: 116%; object-fit: cover; object-position: 50% 42%; filter: sepia(.3) saturate(1.1) brightness(.78);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 28%); mask-image: linear-gradient(90deg, transparent, #000 28%); }
+  .words .text { align-self: center; padding: clamp(80px, 9vw, 120px) clamp(10px, 3vw, 40px) clamp(80px, 9vw, 120px) max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))); }
+  .words .label { margin: 0; font: 700 12px/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--tan); }
+  .words blockquote { margin: 0; }
+  .words blockquote p { margin: 22px 0 0; font: 500 italic clamp(34px, 3.8vw, 58px)/1.1 var(--display); text-wrap: balance; }
+  .words cite { display: block; margin-top: 24px; font: 700 12px/1 var(--ui); letter-spacing: .14em; font-style: normal; color: var(--dim); }
+  .outlets { list-style: none; margin: 34px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+  .outlets a { display: block; padding: 14px 20px; border: 1px solid var(--faint); border-radius: 2px; text-decoration: none; transition: border-color .2s; }
+  .outlets a:hover { border-color: var(--tan); }
+  .outlets b { display: block; font: 600 20px/1.1 var(--display); }
+  .outlets span { display: block; margin-top: 4px; font: 600 12px/1.3 var(--ui); color: var(--tan); }
+  .js .words:not(.in) .text > * { opacity: 0; transform: translateY(16px); }
+  .js .words .text > * { transition: opacity 1s, transform 1s; }
+  .js .words .text > :nth-child(2) { transition-delay: .15s; } .js .words .text > :nth-child(3) { transition-delay: .3s; }
+
+  /* the Fear Factor news, its own small item */
+  .news { background: var(--black); padding: clamp(10px, 2vw, 30px) 0 clamp(80px, 10vw, 120px); }
+  .item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(16px, 2.4vw, 32px); max-width: 860px; margin: 0 auto;
+    padding: clamp(20px, 2.4vw, 28px) clamp(20px, 2.8vw, 34px); border: 1px solid rgba(212, 166, 118, .3); border-radius: 4px; text-decoration: none; background: linear-gradient(90deg, rgba(39, 27, 19, .9), rgba(39, 27, 19, .4)); transition: border-color .2s, transform .2s; }
+  .item:hover { border-color: var(--tan); transform: translateY(-2px); }
+  .item .tag { font: 700 11px/1.3 var(--ui); letter-spacing: .24em; text-transform: uppercase; color: var(--bulb); writing-mode: vertical-rl; rotate: 180deg; padding-left: clamp(14px, 2vw, 24px); border-left: 1px solid var(--faint); }
+  .item h3 { margin: 0; font: 600 clamp(23px, 2.3vw, 31px)/1.1 var(--display); }
+  .item p { margin: 6px 0 0; font: 500 14px/1.5 var(--ui); color: var(--dim); }
+  .item .go { font: 700 13px/1 var(--ui); letter-spacing: .08em; color: var(--tan); white-space: nowrap; }
+
+  /* ================= Filmography: the billing block ================= */
+  .billing { background: var(--black); padding: clamp(40px, 6vw, 80px) 0 clamp(80px, 11vw, 140px); border-top: 1px solid rgba(241, 231, 214, .06); }
+  .bill { text-align: center; padding: 26px 0; border-top: 1px solid var(--faint); }
+  .bill:last-child { border-bottom: 1px solid rgba(212, 166, 118, .35); }
+  .bill h3 { margin: 0 0 16px; font: 700 12px/1 var(--ui); letter-spacing: .2em; text-transform: uppercase; color: var(--tan); }
+  .bill ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 0; }
+  .bill li { padding: 4px clamp(10px, 1.4vw, 20px); border-left: 1px solid var(--faint); }
+  .bill li:first-child { border-left: 0; }
+  .bill a { display: block; padding: 5px 0; text-decoration: none; }
+  .bill b { display: block; font: 600 19px/1.2 var(--display); transition: color .2s; }
+  .bill a:hover b { color: var(--tan); }
+  .bill span { display: block; font: 500 12px/1.4 var(--ui); color: var(--dim); }
+
+  /* ================= Follow: her socials ================= */
+  .follow { background: var(--choc); padding: clamp(80px, 10vw, 130px) 0; }
+  .socials { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 30px); }
+  .social a { position: relative; display: grid; align-content: end; min-height: clamp(260px, 26vw, 340px); padding: clamp(22px, 2.6vw, 34px); border-radius: 4px; overflow: hidden; text-decoration: none; isolation: isolate;
+    box-shadow: inset 0 0 0 1px rgba(212, 166, 118, .28), 0 30px 70px rgba(0, 0, 0, .4); }
+  .social .bg { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 100%; gap: 2px; }
+  .social .bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: sepia(.25) brightness(.55); transition: transform .7s, filter .5s; }
+  .social a::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 25%, rgba(20, 16, 13, .9)); }
+  .social a:hover .bg img { transform: scale(1.04); filter: sepia(.2) brightness(.68); }
+  .social small { font: 700 11px/1 var(--ui); letter-spacing: .26em; text-transform: uppercase; color: var(--bulb); }
+  .social b { display: flex; align-items: center; gap: 12px; margin-top: 12px; font: 600 clamp(32px, 3.4vw, 46px)/1 var(--display); }
+  .social b svg { width: .72em; height: .72em; flex: none; }
+  .social span { display: block; margin-top: 10px; font: 600 14px/1.4 var(--ui); color: var(--tan); }
+  .social.imdb .bg { grid-template-columns: repeat(5, 1fr); }
+  .social.imdb .bg img { object-position: 50% 0; filter: sepia(.35) brightness(.36) blur(1px); }
+  .social.imdb a:hover .bg img { filter: sepia(.3) brightness(.48) blur(0); }
+
+  /* ================= Footer: Brooklyn's tickets ================= */
+  .footer { background: var(--black); border-top: 1px solid #241b14; padding: clamp(80px, 10vw, 120px) 0 0; }
+  .footer .sec { padding-bottom: 36px; }
+  .tickets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 32px); max-width: 1040px; margin: 0 auto; }
+  .ticket { --notch: radial-gradient(circle at 0 50%, transparent 16px, #000 16.5px) left / 51% 100% no-repeat, radial-gradient(circle at 100% 50%, transparent 16px, #000 16.5px) right / 51% 100% no-repeat;
+    display: grid; grid-template-columns: 1fr auto; background: var(--cream); color: #1d140e; -webkit-mask: var(--notch); mask: var(--notch); filter: drop-shadow(0 20px 30px rgba(0, 0, 0, .5)); }
+  .t-main { padding: clamp(22px, 2.6vw, 32px) clamp(28px, 3vw, 42px); }
+  .t-main h3 { margin: 0 0 10px; font: 700 11px/1 var(--ui); letter-spacing: .28em; text-transform: uppercase; color: #8a5a32; }
+  .rep-co { margin: 0; font: 700 clamp(26px, 2.4vw, 34px)/1.1 var(--display); white-space: nowrap; }
+  .rep-who { margin: 4px 0 18px; font: 600 13px/1.3 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: #5b4636; }
+  .rep-go { display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; border-radius: 2px; background: var(--choc); color: var(--cream); font: 700 13px/1 var(--ui); letter-spacing: .06em; text-decoration: none; transition: background .2s, transform .2s; }
+  .rep-go:hover { background: #3b2a1d; transform: translateY(-2px); }
+  .t-stub { display: grid; place-items: center; width: 64px; border-left: 2px dashed #cdbca3; }
+  .rep-mails { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .rep-mail { text-transform: none; letter-spacing: .02em; font-weight: 600; max-width: 100%; }
+  .rep-mail svg { width: 16px; height: 13px; flex: none; }
+  .rep-mail span { overflow-wrap: anywhere; }
+  .tickets > .ticket:nth-child(3):last-child { grid-column: 1 / -1; justify-self: center; width: calc(50% - clamp(16px, 2.4vw, 32px) / 2); }
+  @media (max-width: 1000px) { .tickets > .ticket:nth-child(3):last-child { width: 100%; } }
+  .t-stub span { writing-mode: vertical-rl; rotate: 180deg; font: 700 italic 18px/1 var(--display); letter-spacing: .14em; color: #8a7560; }
+  .more { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 40px; margin: clamp(36px, 4vw, 54px) 0 0; font: 600 14px/1.3 var(--ui); letter-spacing: .14em; text-transform: uppercase; }
+  .more span { color: var(--dim); } .more b { color: var(--cream); margin-left: 8px; }
+  .colophon { text-align: center; margin: 46px 0 0; padding: 22px 0 calc(8px + env(safe-area-inset-bottom)); border-top: 1px solid #241b14; font: 500 13px/1.6 var(--ui); color: var(--dim); }
+  .end-card { display: block; margin: 0 0 10px; font: 600 15px/1 var(--display); letter-spacing: .4em; color: var(--dim); }
+  .built-by { display: inline-block; margin-left: 1.1em; padding-left: 1.1em; border-left: 1px solid color-mix(in srgb, currentColor 35%, transparent); font-size: 12px; font-weight: 400; letter-spacing: .02em; opacity: .85; }
+  .built-by a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+
+  /* ================= Lightbox ================= */
+  .lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(12, 9, 6, .96); }
+  .lightbox[open] { display: grid; place-items: center; }
+  .lightbox::backdrop { background: rgba(12, 9, 6, .9); }
+  .lightbox img { max-width: 92vw; max-height: 88dvh; width: auto; object-fit: contain; }
+  .lightbox button { position: absolute; width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--faint); background: rgba(20, 16, 13, .7); color: var(--cream); font-size: 30px; line-height: 1; cursor: pointer; }
+  .lb-prev { left: 16px; top: 50%; translate: 0 -50%; } .lb-next { right: 16px; top: 50%; translate: 0 -50%; } .lb-close { right: 16px; top: 16px; }
+
+  /* ================= Phones + tablets ================= */
+  @media (max-width: 1100px) {
+    .sheets { grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: 40px; }
+    .sheet { grid-column: span 2; } .sheet:nth-child(4) { grid-column: 2 / span 2; }
+  }
+  @media (max-width: 1000px) { .tickets { grid-template-columns: 1fr; max-width: 600px; } }
+  @media (max-width: 960px) {
+    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .bts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .picks { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .pic { --h: min(560px, calc(var(--screen, 100svh) * .62)); }
+    .words-in { grid-template-columns: 1fr; min-height: 0; }
+    .words .shot { order: 0; aspect-ratio: 4 / 5; max-height: 80vh; }
+    .words .shot img { -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); object-position: 50% 40%; }
+    .words .text { padding: 10px var(--gutter) 70px; }
+  }
+  @media (max-width: 760px) {
+    .bar { transform: scaleY(0); }
+    .hero::before { background: linear-gradient(rgba(14, 9, 5, .55), rgba(14, 9, 5, .15) 30%, rgba(14, 9, 5, .2) 52%, rgba(14, 9, 5, .9)); }
+    .hero { align-items: end; }
+    .titles { padding-bottom: calc(44px + env(safe-area-inset-bottom)); }
+    .nav div { display: none; }
+    .nav { height: auto; padding-top: calc(14px + env(safe-area-inset-top)); justify-content: center; }
+    .hero h1 { font-size: clamp(34px, 10.4vw, 60px); letter-spacing: .05em; }
+    .as small { font-size: 10px; letter-spacing: .2em; }
+    .drape { width: 34px; }
+    .sheets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sheet, .sheet:nth-child(4) { grid-column: auto; } .sheet:nth-child(5) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); }
+    .picks { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
+    .socials { grid-template-columns: minmax(0, 1fr); }
+    .social b { font-size: min(36px, 8.6vw); overflow-wrap: anywhere; } .social b svg { width: .7em; }
+    .item { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .item .tag { writing-mode: horizontal-tb; rotate: 0deg; padding: 0; border: 0; }
+  }
+  @media (max-width: 700px) {
+    .sec-head h2 { font-size: clamp(30px, 9.4vw, 46px); letter-spacing: .02em; overflow-wrap: anywhere; }
+    .bill li { padding: 2px 0; border-left: 0; width: 100%; }
+    .frame { padding: 9px; background-size: 9px 9px; background-image: radial-gradient(circle at center, var(--bulb) 0 1.3px, rgba(244, 211, 157, .25) 1.9px, transparent 3.2px); }
+    .cap h3 { font-size: 18px; } .cap p { font-size: 12px; }
+    .pick b { font-size: 21px; margin-top: 10px; } .pick small { font-size: 10px; letter-spacing: .12em; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .wreath svg { height: 128px; } .wreath.nom svg { height: 116px; } .wreath p { max-width: 190px; margin: 0 -14px; }
+    .wreath em { font-size: 20px; } .wreath.nom em { font-size: 18px; } .wreath small { font-size: 9.5px; letter-spacing: .18em; } .wreath strong { font-size: 10px; letter-spacing: .1em; }
+    .ticket { grid-template-columns: 1fr; } .t-main { padding: 24px 22px; }
+    .t-stub { width: auto; padding: 11px 0; border-left: 0; border-top: 2px dashed #cdbca3; } .t-stub span { writing-mode: horizontal-tb; rotate: 0deg; font-size: 15px; }
+    .rep-co { white-space: normal; }
+    .more { flex-direction: column; align-items: center; gap: 12px; }
+    .built-by { display: block; margin: 6px 0 0; padding: 0; border: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .js .bar, .js .starring, .js .hero h1, .js .as, .js .cta, .js .nav, .js .as span { animation: none !important; }
+    .drape, .frame, .pic, .wreath *, .words .text > * { transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* ===== Package 2 overrides ===== */
+  .hero .fpx { position: absolute; z-index: 5; left: clamp(16px, 3vw, 44px); bottom: clamp(70px, 9vh, 110px); text-align: left; font: 700 11px/1.5 var(--ui); letter-spacing: .24em; text-transform: uppercase; color: var(--dim); }
+  .hero .fpx b { display: block; font: 600 italic 22px/1.1 var(--display); letter-spacing: 0; text-transform: none; color: var(--cream); }
+  .js .hero .fpx { animation: fade 1s 2.8s both; }
+
+  /* Now showing: one-sheets fanned out in depth, the middle one closest; each straightens when you point at it */
+  .fan { list-style: none; margin: 0; padding: 0 0 10px; display: flex; justify-content: center; align-items: flex-start; perspective: 1800px; }
+  .fan li { --r: 0deg; --z: 0px; --x: 0px; position: relative; width: clamp(150px, 17vw, 250px); margin: 0 clamp(-26px, -1.6vw, -8px); transform: translateX(var(--x)) translateZ(var(--z)) rotateY(var(--r));
+    transition: transform .6s cubic-bezier(.2, .7, .2, 1), filter .6s; filter: brightness(.72); transform-style: preserve-3d; }
+  .fan li:nth-child(1) { --r: 26deg; --z: -140px; } .fan li:nth-child(2) { --r: 14deg; --z: -60px; } .fan li:nth-child(3) { z-index: 2; filter: none; }
+  .fan li:nth-child(4) { --r: -14deg; --z: -60px; } .fan li:nth-child(5) { --r: -26deg; --z: -140px; }
+  .fan li:nth-child(1), .fan li:nth-child(5) { z-index: 0; } .fan li:nth-child(2), .fan li:nth-child(4) { z-index: 1; }
+  .fan:hover li { filter: brightness(.55); }
+  .fan li:hover, .fan li:focus-within { --r: 0deg; --z: 60px; filter: none; z-index: 5; }
+  .js .lobby:not(.in) .fan li { --r: 0deg; --z: -400px; filter: brightness(.1); }
+  .fan .frame { filter: none; }
+  .fan a { display: block; text-decoration: none; }
+  .fan .cap { transition: opacity .4s; } .fan li:not(:nth-child(3)) .cap, .fan:hover li:nth-child(3):not(:hover) .cap { opacity: 0; }
+  .fan li:hover .cap, .fan li:focus-within .cap { opacity: 1 !important; }
+  .lobby .hint { margin: 34px 0 0; text-align: center; font: 600 12px/1 var(--ui); letter-spacing: .2em; text-transform: uppercase; color: var(--dim); }
+
+  /* Reels: screen with a running order beside it */
+  .house.side { grid-template-columns: auto minmax(240px, 330px); justify-content: center; align-items: center; justify-items: stretch; gap: clamp(26px, 4vw, 60px); }
+  .side .pic { --h: min(560px, calc(var(--screen, 100svh) * .62)); width: min(calc(var(--h) * var(--rw, 886) / var(--rh, 1920)), calc(100vw - 2 * var(--gutter) - 400px)); }
+  .order { display: grid; gap: 10px; }
+  .order .row { display: grid; grid-template-columns: 74px minmax(0, 1fr); grid-template-rows: 1fr 1fr; column-gap: 16px; row-gap: 0; padding: 10px; border: 1px solid var(--faint); border-radius: 4px; background: rgba(20, 16, 13, .55); cursor: pointer; text-align: left; transition: border-color .3s, background .3s; }
+  .order .row .th { grid-row: 1 / 3; width: 74px; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 2px; filter: brightness(.6) saturate(.6); transition: filter .4s; }
+  .order .row img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+  .order .row b { display: block; align-self: end; font: 600 italic 25px/1.05 var(--display); }
+  .order .row small { display: block; align-self: start; margin-top: 7px; font: 700 11px/1.3 var(--ui); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+  .order .row:hover { border-color: rgba(212, 166, 118, .5); } .order .row:hover .th { filter: brightness(.85); }
+  .order .row[aria-selected="true"] { border-color: var(--tan); background: rgba(59, 42, 29, .7); } .order .row[aria-selected="true"] .th { filter: none; }
+  .order .row[aria-selected="true"] small { color: var(--tan); }
+  .order .row[aria-selected="true"] small::before { content: "Now playing · "; }
+
+  /* Laurels at the head of the filmography */
+  .billing .laurels { margin: 0 0 clamp(40px, 5vw, 60px); }
+
+  /* In her words: split screen, her on the left, the words on the right */
+  .words .shot { order: 0; }
+  .words .shot img { -webkit-mask-image: linear-gradient(270deg, transparent, #000 28%); mask-image: linear-gradient(270deg, transparent, #000 28%); }
+  .words .text { padding: clamp(80px, 9vw, 120px) max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))) clamp(80px, 9vw, 120px) clamp(10px, 3vw, 40px); }
+  /* the Fear Factor news as a trade clipping */
+  .clip { display: block; max-width: 560px; margin: 0 auto; padding: 26px 30px 24px; background: #efe6d4; color: #1d140e; text-decoration: none; rotate: -1.4deg; box-shadow: 0 30px 60px rgba(0, 0, 0, .5);
+    background-image: linear-gradient(rgba(120, 90, 50, .06) 1px, transparent 1px); background-size: 100% 4px; transition: rotate .4s, transform .4s; }
+  .clip:hover { rotate: 0deg; transform: translateY(-3px); }
+  .clip .mast { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 2px solid #1d140e; font: 700 11px/1 var(--ui); letter-spacing: .2em; text-transform: uppercase; }
+  .clip h3 { margin: 14px 0 8px; font: 700 clamp(25px, 2.4vw, 32px)/1.08 var(--display); }
+  .clip p { margin: 0; font: 500 14px/1.55 var(--ui); color: #4a3a2d; }
+  .clip .go { display: inline-block; margin-top: 14px; font: 700 13px/1 var(--ui); color: #8a5a32; }
+
+  /* Follow: big type rows */
+  .rows { list-style: none; margin: 0 auto; padding: 0; max-width: 1060px; border-bottom: 1px solid var(--faint); }
+  .rows a { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: clamp(16px, 3vw, 40px); padding: clamp(20px, 2.6vw, 30px) 0; border-top: 1px solid var(--faint); text-decoration: none; }
+  .rows b { font: 600 clamp(40px, 6vw, 84px)/1 var(--display); transition: color .3s, translate .4s; }
+  .rows span { font: 600 14px/1.4 var(--ui); color: var(--dim); text-align: right; }
+  .rows .pics { display: flex; } .rows .pics img { width: clamp(52px, 5vw, 74px); aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; border-radius: 2px; margin-left: -18px; box-shadow: -6px 0 18px rgba(0, 0, 0, .5); transition: translate .4s; filter: sepia(.2); }
+  .rows a:hover b { color: var(--tan); translate: 10px 0; }
+  .rows a:hover .pics img:nth-child(1) { translate: -12px 0; } .rows a:hover .pics img:nth-child(3) { translate: 12px 0; }
+
+  /* Footer: Brooklyn's tickets laid over the shoreline still */
+  .footer.over { position: relative; isolation: isolate; border-top: 0; overflow: hidden; }
+  .footer.over .backdrop { position: absolute; inset: -12% 0 0; z-index: -2; }
+  .footer.over .backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; filter: sepia(.35) brightness(.62) contrast(1.05); }
+  @media (min-width: 1001px) { .footer.over .tickets { max-width: 1280px; column-gap: clamp(150px, 15vw, 240px); } .footer.over .rep-co { font-size: clamp(24px, 2.1vw, 32px); } }
+  .footer.over::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(var(--choc), rgba(20, 16, 13, .25) 30%, rgba(20, 16, 13, .35) 62%, var(--black) 96%); }
+  .footer.over .sec-head h2, .footer.over .more { text-shadow: 0 2px 20px rgba(0, 0, 0, .7); }
+  .footer.over .colophon { border-top-color: rgba(241, 231, 214, .12); }
+
+  @media (max-width: 1100px) { .fan li { width: clamp(130px, 18vw, 200px); } .fan .cap h3 { font-size: 17px; } .fan .cap p { font-size: 11.5px; } }
+  @media (max-width: 960px) {
+    .house.side { grid-template-columns: 1fr; justify-items: center; }
+    .side .pic { width: min(calc(var(--h) * var(--rw, 886) / var(--rh, 1920)), calc(100vw - 2 * var(--gutter) - 28px)); }
+    .order { width: 100%; max-width: 560px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .words .shot img { -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+    .words .text { padding: 10px var(--gutter) 70px; }
+  }
+  @media (max-width: 760px) {
+    /* phones: the fan becomes a swipeable row of one-sheets, flat, with arrows */
+    .fan { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; perspective: none; gap: 14px; padding: 0 var(--gutter) 10px; margin: 0 calc(-1 * var(--gutter)); scrollbar-width: none; }
+    .fan::-webkit-scrollbar { display: none; }
+    .fan li, .fan li:nth-child(n) { --r: 0deg; --z: 0px; flex: 0 0 66vw; width: auto; margin: 0; filter: none; scroll-snap-align: center; }
+    .fan:hover li { filter: none; }
+    .js .lobby:not(.in) .fan li { --z: 0px; }
+    .order { grid-template-columns: 1fr; }
+    .order .row { grid-template-columns: 56px minmax(0, 1fr); } .order .row .th { width: 56px; } .order .row b { font-size: 21px; }
+    .rows a { grid-template-columns: minmax(0, 1fr) auto; } .rows span { grid-column: 1 / -1; text-align: left; margin-top: -6px; }
+    .rows .pics img { width: 44px; margin-left: -14px; }
+    .hero .fpx { display: none; }
+  }
+  .arrows { display: none; }
+  @media (max-width: 760px) {
+    .arrows { display: flex; justify-content: center; gap: 14px; margin-top: 18px; }
+    .arrows button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(212, 166, 118, .5); background: transparent; color: var(--tan); font-size: 22px; cursor: pointer; }
+  }
+
+  /* ===== round 5 ===== */
+  .drape { display: none; }
+  .words .eyebrow { margin: 0 0 12px; font: 700 11px/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--dim); }
+  /* In her words: the photo fills the width and holds still; the quote sits in the dark beside her face */
+  .words.full { display: grid; align-items: center; min-height: min(94vh, 900px); }
+  .words.full .words-in { display: block; min-height: 0; }
+  .words.full .shot { position: absolute; inset: 0; z-index: -1; overflow: hidden; translate: none !important; }
+  .words.full .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; -webkit-mask-image: none !important; mask-image: none !important; filter: sepia(.28) saturate(1.05) brightness(.82); }
+  .words.full .shot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--black), transparent 16%, transparent 76%, var(--black)), linear-gradient(var(--side, 90deg), rgba(20, 16, 13, .96) 0, rgba(20, 16, 13, .86) 26%, rgba(20, 16, 13, .35) 40%, transparent 50%); }
+  .words.full .text { position: relative; width: min(38vw, 560px); padding: clamp(90px, 10vw, 140px) 0; margin-left: max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))); text-shadow: 0 2px 18px rgba(0, 0, 0, .6); }
+  .words.full.right { --side: 270deg; }
+  .words.full.right .text { margin-left: auto; margin-right: max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))); }
+  .words.full blockquote p { font-size: clamp(30px, 3.1vw, 48px); }
+  .words.full .outlets { position: relative; }
+  /* Filmography: Television and Film share the first line, Series, then Coming soon last */
+  .bill-pair { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--faint); }
+  .bill-pair .bill { border-top: 0; } .bill-pair .bill:last-child { border-bottom: 0; } .bill-pair .bill + .bill { border-left: 1px solid var(--faint); }
+  .bill.soon h3 { color: var(--bulb); }
+  .billing .laurels { margin: 0 0 clamp(44px, 5vw, 64px); }
+  /* Follow along: three cards on a lit stage, no outline */
+  .follow { position: relative; isolation: isolate; overflow: hidden; background: #0f0b08; }
+  .follow::before { content: ""; position: absolute; inset: 0; z-index: -2;
+    background: radial-gradient(38% 60% at 18% 0%, rgba(244, 211, 157, .16), transparent 70%), radial-gradient(38% 60% at 82% 0%, rgba(244, 211, 157, .12), transparent 70%), radial-gradient(70% 50% at 50% 110%, rgba(122, 52, 30, .32), transparent 70%), linear-gradient(#17100b, #0f0b08); }
+  .follow::after { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .5; pointer-events: none;
+    background: conic-gradient(from 160deg at 18% -8%, transparent 0 8deg, rgba(244, 211, 157, .05) 12deg, transparent 22deg), conic-gradient(from 168deg at 82% -8%, transparent 0 8deg, rgba(244, 211, 157, .05) 12deg, transparent 22deg); }
+  .socials { max-width: 1240px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .social a { box-shadow: 0 30px 70px rgba(0, 0, 0, .55); border-radius: 6px; }
+  .social.tiktok .bg { grid-template-columns: repeat(2, 1fr); }
+  .social.tiktok .bg img { filter: grayscale(1) sepia(.2) brightness(.5); }
+  .social b { font-size: clamp(26px, 2.5vw, 38px); }
+  @media (max-width: 1000px) { .socials { grid-template-columns: minmax(0, 1fr); max-width: 620px; } }
+  @media (max-width: 960px) {
+    .words.full { display: block; min-height: 0; }
+    .words.full .shot { position: relative; inset: auto; z-index: 0; aspect-ratio: 4 / 5; max-height: 82vh; }
+    .words.full .shot img { object-position: 50% 40%; }
+    .words.full .shot::after { background: linear-gradient(var(--black), transparent 14%, transparent 64%, var(--black)); }
+    .words.full .text, .words.full.right .text { width: auto; margin: -70px 0 0; padding: 0 var(--gutter) 70px; }
+  }
+  @media (max-width: 700px) { .bill-pair { grid-template-columns: 1fr; } .bill-pair .bill + .bill { border-left: 0; border-top: 1px solid var(--faint); } }
+
+  /* P2: the photo is set wider so her face sits left of centre, clear of the quote */
+  @media (min-width: 961px) { .words.full.right .shot img { width: 128%; left: -28%; } .words.full.right .text { width: min(33vw, 500px); } }
+  /* hero label: in off the burnt film edge */
+  .hero .fpx { left: clamp(40px, 6vw, 96px); bottom: clamp(44px, 6vh, 74px); }
+  /* Now showing: P1's lit one-sheets, held still */
+  .lobby .sheet .frame { translate: none; }
+  /* Reels: warm out-of-focus lights on two layers, drifting at different speeds as you scroll */
+  .theatre { background: #0b0806; }
+  /* a short, soft blend from the hero's black into the reels at the top edge */
+  .theatre::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: clamp(48px, 5vw, 72px); z-index: 1; pointer-events: none; background: linear-gradient(#000, rgba(0, 0, 0, .55) 35%, rgba(0, 0, 0, 0)); }
+  .theatre .lights { position: absolute; left: 0; right: 0; top: -25%; bottom: -25%; z-index: -1; pointer-events: none; }
+  .theatre .lights.far { opacity: .5; filter: blur(3px);
+    background-image: radial-gradient(circle, rgba(244, 211, 157, .35) 0 3px, transparent 9px), radial-gradient(circle, rgba(212, 120, 70, .25) 0 2px, transparent 8px);
+    background-size: 230px 190px, 310px 260px; background-position: 20px 40px, 140px 120px; }
+  .theatre .lights.near { opacity: .4; filter: blur(10px);
+    background-image: radial-gradient(circle, rgba(244, 211, 157, .32) 0 14px, transparent 30px), radial-gradient(circle, rgba(200, 110, 60, .22) 0 18px, transparent 38px);
+    background-size: 520px 460px, 680px 560px; background-position: 60px 90px, 380px 300px;
+    -webkit-mask-image: linear-gradient(90deg, #000, transparent 30%, transparent 70%, #000); mask-image: linear-gradient(90deg, #000, transparent 30%, transparent 70%, #000); }
+  /* Photo call: a contact sheet on film base, frame numbers, and a film strip for the set photos */
+  .photocall.contact { background: #0c0a09; }
+  .photocall.contact::before { opacity: 0; }
+  .contact .grid { counter-reset: fr; padding: 18px; background: #151110; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(241, 231, 214, .06), 0 40px 90px rgba(0, 0, 0, .6); }
+  .contact .grid li { counter-increment: fr; position: relative; }
+  .contact .grid li::after { content: counter(fr) "A"; position: absolute; left: 6px; bottom: -1px; translate: 0 100%; font: 700 10px/1.6 var(--ui); letter-spacing: .14em; color: #e0a23a; opacity: .8; }
+  .contact .grid { row-gap: clamp(24px, 2.4vw, 32px); padding-bottom: 34px; }
+  .contact .bts-title { display: block; margin: clamp(48px, 6vw, 72px) 0 18px; }
+  .contact .grid img { filter: saturate(.85) contrast(1.03); }
+  .contact .grid button { border-radius: 1px; position: relative; }
+  .contact .bts { position: relative; padding: 30px 14px; background: #0a0807; border-radius: 2px; gap: 10px; }
+  .contact .bts::before, .contact .bts::after { content: ""; position: absolute; left: 10px; right: 10px; height: 10px; background: radial-gradient(closest-side, transparent 0, transparent 0) , repeating-linear-gradient(90deg, #2a221d 0 14px, transparent 14px 26px); border-radius: 2px; }
+  .contact .bts::before { top: 10px; } .contact .bts::after { bottom: 10px; }
+  .contact .bts img { filter: grayscale(1) sepia(.16) contrast(1.05); }
+  .contact .bts-title { font-style: normal; font: 700 12px/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--dim); }
+  /* Fear Factor: a coming-attractions card, on the same dark as In her words */
+  .news { background: var(--black); padding-top: 0; }
+  .coming { display: grid; justify-items: center; gap: 12px; max-width: 680px; margin: 0 auto; padding: clamp(30px, 4vw, 46px) clamp(22px, 4vw, 50px); text-align: center; text-decoration: none; position: relative;
+    border-top: 1px solid rgba(212, 166, 118, .35); border-bottom: 1px solid rgba(212, 166, 118, .35); background: radial-gradient(60% 90% at 50% 50%, rgba(155, 40, 30, .14), transparent 75%); transition: background .4s; }
+  .coming .tag { display: inline-flex; align-items: center; gap: 10px; font: 700 11px/1 var(--ui); letter-spacing: .34em; text-transform: uppercase; color: var(--bulb); }
+  .coming .tag::before, .coming .tag::after { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--bulb); box-shadow: 0 0 10px var(--bulb); }
+  .coming h3 { margin: 0; font: 600 clamp(30px, 3.4vw, 46px)/1.05 var(--display); text-wrap: balance; }
+  .coming p { margin: 0; max-width: 500px; font: 500 15px/1.55 var(--ui); color: var(--dim); }
+  .coming .go { margin-top: 6px; font: 700 13px/1 var(--ui); letter-spacing: .08em; color: var(--tan); }
+  .coming:hover { background: radial-gradient(60% 90% at 50% 50%, rgba(155, 40, 30, .24), transparent 75%); }
+  .follow .sec-head p { color: var(--tan); }
+  @media (max-width: 760px) { .hero .fpx { display: none; } .contact .grid { padding: 10px; } .contact .bts { padding: 24px 8px; } }
+  /* ===== round 6 ===== */
+  /* Hero video fades in once it is actually playing, like the rest of the hero, instead of popping on */
+  .js .hero video, .js .hero .poster-still { opacity: 0; transition: opacity 2.2s cubic-bezier(.4, 0, .2, 1); }
+  .js .hero video.on, .js .hero .poster-still.on { opacity: 1; }
+
+  /* In her words: layout D locked 2026-12-02 (html[data-say="d"]); text never sits on the photo */
+  .say { position: relative; isolation: isolate; overflow: hidden; background: var(--black); padding: clamp(90px, 11vw, 150px) 0 clamp(60px, 7vw, 90px); }
+  .say-in { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(40px, 6vw, 100px); }
+  .say-pic { position: relative; margin: 0; }
+  .say-pic img { display: none; width: 100%; height: 100%; object-fit: cover; }
+  html:not([data-say]) .say .v-a, html[data-say="a"] .say .v-a, html[data-say="b"] .say .v-b, html[data-say="c"] .say .v-c, html[data-say="d"] .say .v-d { display: block; }
+  .say-label { margin: 0; font: 700 12px/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--tan); }
+  .say blockquote { margin: 0; }
+  .say blockquote p { margin: 24px 0 0; font: 500 italic clamp(30px, 3.2vw, 48px)/1.12 var(--display); text-wrap: balance; }
+  .say cite { display: block; margin-top: 22px; font: 700 12px/1 var(--ui); letter-spacing: .14em; font-style: normal; color: var(--dim); }
+  .say .outlets { margin-top: 32px; }
+  .js .say:not(.in) .say-text > *, .js .say:not(.in) .say-pic { opacity: 0; transform: translateY(16px); }
+  .js .say .say-text > *, .js .say .say-pic { transition: opacity 1.1s, transform 1.1s; }
+  .js .say .say-text > :nth-child(2) { transition-delay: .15s; } .js .say .say-text > :nth-child(3) { transition-delay: .3s; }
+
+  /* A · Framed still: her close-up off the set monitor as one print, the quote beside it, both on the page's own dark */
+  html:not([data-say]) .say-pic, [data-say="a"] .say-pic { aspect-ratio: 1058 / 808; border-radius: 2px; overflow: hidden; box-shadow: 0 40px 90px rgba(0, 0, 0, .6), 0 0 0 1px rgba(212, 166, 118, .22); }
+  html:not([data-say]) .say-pic img, [data-say="a"] .say-pic img { object-position: 50% 40%; filter: saturate(.94) sepia(.08); }
+
+  /* B · Letterbox: an on-set still in a 2.39:1 frame, the quote under it like a subtitle */
+  [data-say="b"] .say-in { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: clamp(40px, 5vw, 64px); }
+  [data-say="b"] .say-pic { width: 100%; aspect-ratio: 2.39 / 1; overflow: hidden; border-radius: 2px; box-shadow: 0 40px 90px rgba(0, 0, 0, .6); }
+  [data-say="b"] .say-pic img { object-position: 50% 24%; filter: sepia(.18) contrast(1.04); }
+  [data-say="b"] .say-text { max-width: 860px; text-align: center; }
+  [data-say="b"] .say .outlets { justify-content: center; }
+  [data-say="b"] .say .outlets a { text-align: left; }
+
+  /* C · Clean split: the still runs to the left edge of the page, hard-edged; the quote on plain dark beside it */
+  [data-say="c"] .say { padding: 0; }
+  [data-say="c"] .say-in { max-width: none; padding: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
+  [data-say="c"] .say-pic { height: min(88vh, 820px); overflow: hidden; }
+  [data-say="c"] .say-pic img { object-position: 48% 40%; filter: saturate(.94) sepia(.08); }
+  [data-say="c"] .say-text { padding: clamp(60px, 7vw, 100px) max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))) clamp(60px, 7vw, 100px) clamp(40px, 6vw, 100px); }
+  [data-say="c"] .news { padding-top: clamp(60px, 7vw, 90px); }
+
+  /* D · Light pause: the clapperboard still melts into its own grey, the words in ink on the same grey */
+  [data-say="d"] .say { --paper: #c9c5bc; background: var(--paper); color: #1d140e; padding: 0; }
+  [data-say="d"] .say-in { max-width: none; padding: 0; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0; }
+  [data-say="d"] .say-pic { aspect-ratio: 857 / 451; }
+  [data-say="d"] .say-pic img { filter: grayscale(1) sepia(.12) contrast(1.02);
+    -webkit-mask-image: linear-gradient(90deg, #000 62%, transparent), linear-gradient(transparent, #000 14%, #000 86%, transparent); -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(90deg, #000 62%, transparent), linear-gradient(transparent, #000 14%, #000 86%, transparent); mask-composite: intersect; }
+  [data-say="d"] .say-text { padding: clamp(80px, 9vw, 130px) max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))) clamp(80px, 9vw, 130px) clamp(20px, 3vw, 50px); }
+  [data-say="d"] .say-label { color: #7a4f2c; }
+  [data-say="d"] .say cite { color: rgba(29, 20, 14, .66); }
+  [data-say="d"] .say .outlets a { border-color: rgba(29, 20, 14, .28); }
+  [data-say="d"] .say .outlets a:hover { border-color: #1d140e; }
+  [data-say="d"] .say .outlets span { color: #7a4f2c; }
+  [data-say="d"] .news { padding-top: clamp(60px, 7vw, 90px); }
+
+  @media (max-width: 960px) {
+    .say-in, [data-say] .say-in { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    [data-say="c"] .say-pic { height: auto; aspect-ratio: 4 / 5; max-height: 80vh; }
+    [data-say="c"] .say-text, [data-say="d"] .say-text { padding: 0 var(--gutter) 70px; }
+    [data-say="c"] .say-in, [data-say="d"] .say-in { gap: 36px; }
+    [data-say="d"] .say-pic img { -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
+    [data-say="b"] .say-pic { aspect-ratio: 16 / 10; }
+  }
+  @media (prefers-reduced-motion: reduce) { .js .hero video, .js .hero .poster-still, .say * { transition: none !important; } }
+  /* Fear Factor: the same button as the press links, under a small "Upcoming" tag */
+  .up { display: grid; justify-items: center; gap: 16px; }
+  .up-tag { margin: 0; display: inline-flex; align-items: center; gap: 10px; font: 700 11px/1 var(--ui); letter-spacing: .3em; text-transform: uppercase; color: var(--bulb); }
+  .up-tag::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--bulb); box-shadow: 0 0 10px var(--bulb); }
+  .up .outlets { margin: 0; justify-content: center; }
+  .news { padding-bottom: clamp(70px, 8vw, 100px); }
+  /* Footer (from Package 1): the ticket buttons in cinema red so they pop off the cream */
+  .rep-go { background: #9b1c22; color: #fff4e6; box-shadow: 0 8px 20px rgba(155, 28, 34, .35); }
+  .rep-go:hover { background: #b8242b; }
+  /* Sticky menu: a copy of the hero menu pinned to the top once the hero has scrolled away (built in the script at the end) */
+  main section[id], footer[id] { scroll-margin-top: 58px; }
+  .stick { position: fixed; z-index: 50; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    padding: env(safe-area-inset-top) clamp(16px, 3vw, 44px) 0; background: var(--black); border-bottom: 1px solid var(--faint);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .35); transform: translateY(-110%); visibility: hidden; transition: transform .45s cubic-bezier(.2, .7, .2, 1), visibility 0s .45s; }
+  .stick.on { transform: none; visibility: visible; transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
+  .stick > a { padding: 18px 12px; margin-left: -12px; font: 700 18px/1 var(--display); letter-spacing: .14em; text-decoration: none; }
+  .stick .links { display: flex; gap: clamp(14px, 2vw, 30px); }
+  .stick .links a { padding: 19px 4px; font: 600 13px/1 var(--ui); letter-spacing: .06em; text-decoration: none; opacity: .8; transition: opacity .3s, color .3s; }
+  .stick .links a:hover, .stick .links a[aria-current] { opacity: 1; color: var(--tan); }
+  .stick .menu { display: none; }
+  @media (max-width: 960px) {
+    .nav div { display: none; }
+    .nav { justify-content: center; }
+    .stick .menu { display: block; min-height: 48px; padding: 0 4px 0 16px; border: 0; background: none; color: var(--tan); font: 700 12px/1 var(--ui); letter-spacing: .22em; text-transform: uppercase; cursor: pointer; }
+    .stick .links { position: absolute; top: 100%; left: 0; right: 0; display: none; flex-direction: column; gap: 0; padding: 6px var(--gutter) 14px; background: var(--black); border-bottom: 1px solid var(--faint); }
+    .stick.open .links { display: flex; }
+    .stick .links a { padding: 15px 0; font: 600 italic 24px/1.1 var(--display); letter-spacing: 0; border-top: 1px solid var(--faint); }
+    .stick .links a:first-child { border-top: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .stick, .stick.on { transition: none; } }
+</style>
+<script>
+  document.documentElement.classList.add('js');
+  (() => { if (!matchMedia('(pointer: coarse)').matches) return;
+    const r = document.documentElement; let w = 0;
+    const pin = () => { if (innerWidth === w) return; w = innerWidth; r.style.setProperty('--screen', innerHeight + 'px'); };
+    pin(); addEventListener('resize', pin); })();
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav" aria-label="Sections"><b>JS</b><div><a href="#reel">Reels</a><a href="#showing">Now showing</a><a href="#photos">Photo call</a><a href="#words">In her words</a><a href="#credits">Filmography</a><a href="#follow">Follow along</a><a href="#contact">Bookings</a></div></nav>
+<video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture disableremoteplayback x-webkit-airplay="deny"></video>
+  <script>
+    /* Wide screens: three of her vertical scenes side by side (3 × 9:16 ≈ 16:9). Narrow/portrait: one full-screen vertical.
+       iOS (all WebKit) plays the MP4 inside an <img> (a silent looping picture with no controls); the video comes back if WebKit can't decode it. */
+    (() => {
+      const v = document.currentScript.previousElementSibling;
+      const wide = matchMedia('(min-width: 761px) and (min-aspect-ratio: 1/1)').matches;
+      const src = 'assets/new/video/' + (wide ? 'hero-tri' : 'hero-v');
+      v.poster = src + '.jpg';
+      const show = el => requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('on')));
+      v.addEventListener('playing', () => show(v), { once: true });
+      setTimeout(() => show(v), 2600); /* autoplay blocked: fade the poster in instead */
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const ua = navigator.userAgent, ios = /iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      const play = () => { v.src = src + '.mp4'; v.preload = 'auto'; v.play().catch(() => {}); };
+      if (!ios && !/[?&]heroimg\b/.test(location.search)) return play();
+      const img = new Image();
+      img.className = 'poster-still'; img.alt = ''; img.setAttribute('aria-hidden', 'true');
+      img.onload = () => { v.replaceWith(img); show(img); };
+      img.onerror = play;
+      img.src = src + '.mp4';
+    })();
+  </script>
+  <i class="bar t" aria-hidden="true"></i><i class="bar b" aria-hidden="true"></i>
+  <div class="titles">
+    <p class="starring">Starring</p>
+    <h1>Jayda Stephens</h1>
+    <p class="as" aria-label="As Sierra in Tides of Desire, Stella Hart in This Time I Choose Mr. Mafia, and Ellie in Step Aside! The Chairman Is Here"><span aria-hidden="true"><i>as Sierra</i><small>Tides of Desire</small></span></p>
+    <div class="cta">
+      <a class="btn tan" href="#reel" data-watch="0"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch the reels</a>
+      <a class="btn line" href="#contact">Casting &amp; bookings</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="theatre" id="reel" aria-labelledby="reel-title" data-player data-reveal>
+    <canvas data-glow width="40" height="30" aria-hidden="true"></canvas>
+    <i class="lights far" data-depth="-.22" aria-hidden="true"></i><i class="lights near" data-depth=".16" aria-hidden="true"></i>
+    <div class="sec">
+      <div class="sec-head"><p>Screening room</p><h2 id="reel-title">The reels</h2></div>
+      <div class="house side">
+        <div class="screen">
+          <div class="pic">
+            <video src="assets/video/the-passenger.mp4" poster="assets/r4/passenger.jpg" playsinline preload="none" aria-label="Jayda Stephens reels"></video>
+            <button class="play" type="button" aria-label="Play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+        <div class="order" role="tablist" aria-label="Choose a reel">
+          <button class="row" type="button" role="tab" aria-selected="true" data-key="passenger" data-title="The Passenger" data-src="assets/video/the-passenger.mp4" data-poster="assets/r4/passenger.jpg" data-ratio="1196/720"><span class="th"><img src="assets/r4/passenger-360.webp" alt="" loading="lazy" width="360" height="480"></span><b>The Passenger</b><small>Short film · 0:52</small></button>
+          <button class="row" type="button" role="tab" aria-selected="false" data-key="demo" data-title="Demo reel" data-src="assets/new/video/reel.mp4" data-poster="assets/new/video/reel.jpg" data-ratio="886/1920"><span class="th"><img src="assets/new/video/reel-360.webp" alt="" loading="lazy" width="360" height="780"></span><b>Demo reel</b><small>Demo reel · 2:04</small></button>
+          <button class="row" type="button" role="tab" aria-selected="false" data-key="mean-girl" data-title="Mean Girl" data-src="assets/new/video/mean-girl.mp4" data-poster="assets/new/video/mean-girl.jpg" data-ratio="720/1304"><span class="th"><img src="assets/new/video/mean-girl-360.webp" alt="" loading="lazy" width="360" height="652"></span><b>Mean Girl</b><small>Scene reel · 2:02</small></button>
+          <button class="row" type="button" role="tab" aria-selected="false" data-key="dupont" data-title="duPont Registry" data-src="assets/r4/dupont.mp4" data-poster="assets/r4/dupont.jpg" data-ratio="720/900"><span class="th"><img src="assets/r4/dupont-360.webp" alt="" loading="lazy" width="360" height="480"></span><b>duPont Registry</b><small>Commercial · 0:31</small></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lobby" id="showing" aria-labelledby="showing-title" data-reveal>
+    <div class="sec">
+      <div class="sec-head"><p>Featured work</p><h2 id="showing-title">Now showing</h2></div>
+      <ul class="sheets">
+        <li class="sheet"><a href="https://www.imdb.com/title/tt33055254/" rel="noopener"><div class="frame"><div class="one"><img srcset="assets/posters/every-year-480.webp 480w, assets/posters/every-year.webp 1000w" sizes="(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 250px" src="assets/posters/every-year-480.webp" alt="Every Year After poster, Prime Video" loading="lazy" decoding="async" width="1000" height="1778"></div></div>
+          <div class="cap"><h3>Every Year After</h3><p>Prime Video · 2026 · <b>IMDb ↗</b></p></div></a></li>
+        <li class="sheet"><a href="https://www.imdb.com/title/tt6604188/" rel="noopener"><div class="frame"><div class="one"><img srcset="assets/posters/tron-480.webp 480w, assets/posters/tron.webp 1000w" sizes="(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 250px" src="assets/posters/tron-480.webp" alt="Tron: Ares poster" loading="lazy" decoding="async" width="1000" height="1479"></div></div>
+          <div class="cap"><h3>Tron: Ares</h3><p>Feature film · 2025 · <b>IMDb ↗</b></p></div></a></li>
+        <li class="sheet"><a href="https://www.imdb.com/title/tt38839274/" rel="noopener"><div class="frame"><div class="one"><img srcset="assets/posters/mr-mafia-480.webp 480w, assets/posters/mr-mafia.webp 1000w" sizes="(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 250px" src="assets/posters/mr-mafia-480.webp" alt="This Time I Choose Mr. Mafia poster" loading="lazy" decoding="async" width="1000" height="1333"></div></div>
+          <div class="cap"><h3>This Time I Choose Mr. Mafia</h3><p>Series · 2025 · <b>IMDb ↗</b></p></div></a></li>
+        <li class="sheet"><a href="https://www.imdb.com/title/tt41214319/" rel="noopener"><div class="frame"><div class="one"><img srcset="assets/posters/step-aside-480.webp 480w, assets/posters/step-aside.webp 778w" sizes="(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 250px" src="assets/posters/step-aside-480.webp" alt="Step Aside! The Chairman Is Here poster" loading="lazy" decoding="async" width="778" height="1080"></div></div>
+          <div class="cap"><h3>Step Aside! The Chairman Is Here</h3><p>Series · 2026 · <b>IMDb ↗</b></p></div></a></li>
+        <li class="sheet"><a href="https://www.imdb.com/title/tt37929621/" rel="noopener"><div class="frame"><div class="one"><img srcset="assets/posters/tides-480.webp 480w, assets/posters/tides.webp 1000w" sizes="(max-width: 760px) 45vw, (max-width: 1100px) 30vw, 250px" src="assets/posters/tides-480.webp" alt="Tides of Desire poster" loading="lazy" decoding="async" width="1000" height="1344"></div></div>
+          <div class="cap"><h3>Tides of Desire</h3><p>Series · 2025 · <b>IMDb ↗</b></p></div></a></li>
+      </ul>
+    </div>
+  </section>
+
+<section class="photocall contact" id="photos" aria-labelledby="photos-title">
+    <div class="sec">
+      <div class="sec-head"><p>Stills &amp; on set</p><h2 id="photos-title">Photo call</h2></div>
+      <ul class="grid" data-gallery>
+        <li><button type="button" aria-label="Open photo 1"><img srcset="assets/new/hs-tank-480.webp 480w, assets/new/hs-tank-900.webp 900w, assets/new/hs-tank.webp 1291w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/hs-tank-900.webp" data-full="assets/new/hs-tank.webp" alt="Jayda Stephens headshot in a white tank top, warm light" loading="lazy" decoding="async" width="1291" height="1613"></button></li>
+        <li><button type="button" aria-label="Open photo 2"><img srcset="assets/new/hs-navy-480.webp 480w, assets/new/hs-navy-900.webp 900w, assets/new/hs-navy.webp 1290w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/hs-navy-900.webp" data-full="assets/new/hs-navy.webp" alt="Jayda Stephens headshot in a navy top" loading="lazy" decoding="async" width="1290" height="1911"></button></li>
+        <li><button type="button" aria-label="Open photo 3"><img srcset="assets/new/hs-shoulder-bw-480.webp 480w, assets/new/hs-shoulder-bw-900.webp 900w, assets/new/hs-shoulder-bw.webp 1290w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/hs-shoulder-bw-900.webp" data-full="assets/new/hs-shoulder-bw.webp" alt="Jayda Stephens over-the-shoulder portrait, black and white" loading="lazy" decoding="async" width="1290" height="1935"></button></li>
+        <li><button type="button" aria-label="Open photo 4"><img srcset="assets/new/front-480.webp 480w, assets/new/front-900.webp 900w, assets/new/front.webp 1290w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/front-900.webp" data-full="assets/new/front.webp" alt="Jayda Stephens digital, hair back, facing camera" loading="lazy" decoding="async" width="1290" height="1687"></button></li>
+        <li><button type="button" aria-label="Open photo 5"><img srcset="assets/new/hs-shoulder-480.webp 480w, assets/new/hs-shoulder-900.webp 900w, assets/new/hs-shoulder.webp 1290w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/hs-shoulder-900.webp" data-full="assets/new/hs-shoulder.webp" alt="Jayda Stephens looking over her shoulder" loading="lazy" decoding="async" width="1290" height="1935"></button></li>
+        <li><button type="button" aria-label="Open photo 6"><img srcset="assets/photos/hands-480.webp 480w, assets/photos/hands-900.webp 900w, assets/photos/hands.webp 1373w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/photos/hands-900.webp" data-full="assets/photos/hands.webp" alt="Jayda Stephens close-up, hands at her temples" loading="lazy" decoding="async" width="1373" height="1717"></button></li>
+        <li><button type="button" aria-label="Open photo 7"><img srcset="assets/new/hs-tank-bw-480.webp 480w, assets/new/hs-tank-bw-900.webp 900w, assets/new/hs-tank-bw.webp 1290w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/hs-tank-bw-900.webp" data-full="assets/new/hs-tank-bw.webp" alt="Jayda Stephens headshot, black and white" loading="lazy" decoding="async" width="1290" height="1935"></button></li>
+        <li><button type="button" aria-label="Open photo 8"><img srcset="assets/new/profile-480.webp 480w, assets/new/profile-900.webp 900w, assets/new/profile.webp 1290w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/profile-900.webp" data-full="assets/new/profile.webp" alt="Jayda Stephens in profile, hair in a ponytail" loading="lazy" decoding="async" width="1290" height="1705"></button></li>
+        <li><button type="button" aria-label="Open photo 9"><img srcset="assets/new/jeans-480.webp 480w, assets/new/jeans-900.webp 900w, assets/new/jeans.webp 1289w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/new/jeans-900.webp" data-full="assets/new/jeans.webp" alt="Jayda Stephens digital in a black top and jeans" loading="lazy" decoding="async" width="1289" height="1709"></button></li>
+        <li><button type="button" aria-label="Open photo 10"><img srcset="assets/photos/laugh-bw-480.webp 480w, assets/photos/laugh-bw-900.webp 900w, assets/photos/laugh-bw.webp 1080w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/photos/laugh-bw-900.webp" data-full="assets/photos/laugh-bw.webp" alt="Jayda Stephens laughing, black and white" loading="lazy" decoding="async" width="1080" height="1350"></button></li>
+        <li><button type="button" aria-label="Open photo 11"><img srcset="assets/photos/hs-white-480.webp 480w, assets/photos/hs-white-900.webp 900w, assets/photos/hs-white.webp 1440w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/photos/hs-white-900.webp" data-full="assets/photos/hs-white.webp" alt="Jayda Stephens headshot in a white tank, hair down" loading="lazy" decoding="async" width="1440" height="1919"></button></li>
+        <li><button type="button" aria-label="Open photo 12"><img srcset="assets/photos/leather-480.webp 480w, assets/photos/leather.webp 644w" sizes="(max-width: 700px) 50vw, (max-width: 960px) 33vw, 300px" src="assets/photos/leather.webp" data-full="assets/photos/leather.webp" alt="Jayda Stephens in a black leather jacket" loading="lazy" decoding="async" width="644" height="805"></button></li>
+      </ul>
+      <p class="bts-title">Behind the scenes</p>
+      <ul class="bts" data-gallery>
+        <li><button type="button" aria-label="Open on-set photo 1"><img srcset="assets/new/set-love-480.webp 480w, assets/new/set-love-900.webp 900w, assets/new/set-love.webp 1600w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/set-love-900.webp" data-full="assets/new/set-love.webp" alt="Jayda Stephens laughing on set beside a wall of photos, black and white" loading="lazy" decoding="async" width="1600" height="900"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 2"><img srcset="assets/new/bts-phone-480.webp 480w, assets/new/bts-phone-900.webp 900w, assets/new/bts-phone.webp 1600w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/bts-phone-900.webp" data-full="assets/new/bts-phone.webp" alt="Jayda Stephens on set between setups, looking into the lens, black and white" loading="lazy" decoding="async" width="1600" height="900"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 3"><img srcset="assets/new/set-couch-480.webp 480w, assets/new/set-couch-900.webp 900w, assets/new/set-couch.webp 1600w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/set-couch-900.webp" data-full="assets/new/set-couch.webp" alt="Jayda Stephens in a living-room scene, camera rolling, black and white" loading="lazy" decoding="async" width="1600" height="900"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 4"><img srcset="assets/new/bts-laugh-480.webp 480w, assets/new/bts-laugh-900.webp 900w, assets/new/bts-laugh.webp 1290w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/bts-laugh-900.webp" data-full="assets/new/bts-laugh.webp" alt="Jayda Stephens on set, between takes, black and white" loading="lazy" decoding="async" width="1290" height="726"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 5"><img srcset="assets/new/set-night-480.webp 480w, assets/new/set-night-900.webp 900w, assets/new/set-night.webp 1600w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/set-night-900.webp" data-full="assets/new/set-night.webp" alt="Jayda Stephens holding a microphone in a night scene at the football field, black and white" loading="lazy" decoding="async" width="1600" height="900"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 6"><img srcset="assets/new/bts-courtyard-480.webp 480w, assets/new/bts-courtyard-900.webp 900w, assets/new/bts-courtyard.webp 1600w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/bts-courtyard-900.webp" data-full="assets/new/bts-courtyard.webp" alt="Jayda Stephens on set, crew framing a courtyard scene, black and white" loading="lazy" decoding="async" width="1600" height="900"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 7"><img srcset="assets/new/bts-fistbump-480.webp 480w, assets/new/bts-fistbump-900.webp 900w, assets/new/bts-fistbump.webp 1290w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/bts-fistbump-900.webp" data-full="assets/new/bts-fistbump.webp" alt="Jayda Stephens on set, a fist bump before the take, black and white" loading="lazy" decoding="async" width="1290" height="726"></button></li>
+        <li><button type="button" aria-label="Open on-set photo 8"><img srcset="assets/new/bts-field-480.webp 480w, assets/new/bts-field-900.webp 900w, assets/new/bts-field.webp 1290w" sizes="(max-width: 960px) 50vw, 300px" src="assets/new/bts-field-900.webp" data-full="assets/new/bts-field.webp" alt="Jayda Stephens on set, a scene at the football field, black and white" loading="lazy" decoding="async" width="1290" height="726"></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="say" id="words" aria-labelledby="words-title" data-reveal>
+    <div class="say-in">
+      <figure class="say-pic">
+        <img class="v-d" src="assets/r6/clapper.webp" alt="Jayda Stephens beside the clapperboard on set, black and white" loading="lazy" decoding="async" width="857" height="451">
+      </figure>
+      <div class="say-text">
+        <h2 id="words-title" class="say-label">In her words</h2>
+        <blockquote><p>“There’s something powerful about telling a story that allows people to feel seen or understood.”</p><cite>Jayda in Digital Journal · 2026</cite></blockquote>
+        <ul class="outlets">
+          <li><a href="https://www.digitaljournal.com/article/jayda-stephens-talks-about-her-motivations-and-future-plans-as-an-actress/" rel="noopener"><b>Digital Journal</b><span>The interview ↗</span></a></li>
+          <li><a href="https://medium.com/@engjellhasula7/meet-jayda-stephens-finding-truth-in-the-fast-lane-a1eaf83e2ba0" rel="noopener"><b>Medium</b><span>Finding truth in the fast lane ↗</span></a></li>
+          <li><a href="https://deadline.com/2026/10/fear-factor-spinoff-vertical-scripted-series-fox-my-drama-1237206258/" rel="noopener"><b>Deadline</b><span>Upcoming <i>Fear Factor</i> microseries ↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="billing" id="credits" aria-labelledby="credits-title">
+    <div class="sec">
+      <div class="sec-head"><p>Credits</p><h2 id="credits-title">Filmography</h2></div>
+      <div class="laurels">
+        <div class="wreath " data-reveal><p><small>Winner</small><em>Best Actress</em><strong>Microdrama · <i>Tides of Desire</i></strong><small>Vertical Festival 2026</small></p></div>
+        <div class="wreath nom" data-reveal><p><small>Nominee</small><em>Best Actress</em><strong><i>Step Aside! The Chairman Is Here</i></strong><small>Vertical Shorts Festival 2026</small></p></div>
+      </div>
+      <div class="bill-pair"><div class="bill"><h3>Television</h3><ul><li><a href="https://www.imdb.com/title/tt33055254/" rel="noopener"><b>Every Year After</b><span>Attractive Young Woman · Prime Video · 2026</span></a></li></ul></div><div class="bill"><h3>Film</h3><ul><li><a href="https://www.imdb.com/title/tt6604188/" rel="noopener"><b>Tron: Ares</b><span>Bodyguard #3 (uncredited) · 2025</span></a></li></ul></div></div>
+      <div class="bill"><h3>Series</h3><ul><li><a href="https://www.imdb.com/title/tt50339051/" rel="noopener"><b>Love and Fortune</b><span>Fortune · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt44523497/" rel="noopener"><b>My Gynecologist Lover</b><span>Sarah Donovan · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt42958508/" rel="noopener"><b>Wannabe, Get Out of My First Class!</b><span>Anna · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt42469865/" rel="noopener"><b>Found My Daddy at the Construction Site</b><span>Jada Mendez · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt41353349/" rel="noopener"><b>Mutual Redemption with the Mafia Boss</b><span>Connie · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt41214319/" rel="noopener"><b>Step Aside! The Chairman Is Here</b><span>Ellie · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt40574330/" rel="noopener"><b>All You Need Is Love</b><span>Marge · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt39307506/" rel="noopener"><b>Her Last Tear</b><span>Brianna Williams · 2026</span></a></li><li><a href="https://www.imdb.com/title/tt39293187/" rel="noopener"><b>Heiress&#x27;s Ballet Revenge</b><span>Lady Giselle · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt39834787/" rel="noopener"><b>The Royal Bride&#x27;s Mistake</b><span>Duchess Alice Van Der Erinberg / Ally · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt39176076/" rel="noopener"><b>Mommy Why Does Daddy Hate Me</b><span>Sophia Clarke / Isabel Frost · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt39137698/" rel="noopener"><b>Victorian Heiress Survival Guide</b><span>Genevieve Carroway · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt38839274/" rel="noopener"><b>This Time I Choose Mr. Mafia</b><span>Stella Hart · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt37929621/" rel="noopener"><b>Tides of Desire</b><span>Sierra · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt37593972/" rel="noopener"><b>Don&#x27;t Mess with the Billionaire Mother</b><span>Emily Howard · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt37499846/" rel="noopener"><b>The Billionaire Heiress&#x27;s Ex-Ectomy</b><span>Emily Carter · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt37049153/" rel="noopener"><b>Swallow Me Whole</b><span>Mandy · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt37021685/" rel="noopener"><b>The Heiress&#x27;s Blind Love</b><span>Grace Harrison · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt37231510/" rel="noopener"><b>Marrying My CEO Ex with Our Baby</b><span>Emma · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt35844624/" rel="noopener"><b>My Heart Dies from Home</b><span>Charlotte Walker · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt35474226/" rel="noopener"><b>Love After Layoffs</b><span>Kasey · 2025</span></a></li><li><a href="https://www.imdb.com/title/tt33796556/" rel="noopener"><b>It&#x27;s Meant to Be</b><span>Sylvia · 2024</span></a></li><li><a href="https://www.imdb.com/title/tt33362997/" rel="noopener"><b>Our Dirty Little Secrets</b><span>Daphne · 2024</span></a></li><li><a href="https://www.imdb.com/title/tt33083670/" rel="noopener"><b>My Poor Ex-Wife Is a Heiress</b><span>Crystal Brown · 2024</span></a></li></ul></div>
+      <div class="bill soon"><h3>Coming soon</h3><ul><li><a href="https://deadline.com/2026/10/fear-factor-spinoff-vertical-scripted-series-fox-my-drama-1237206258/" rel="noopener"><b>Untitled Fear Factor microseries</b><span>FOX &amp; Endemol Shine · My Drama · Soon</span></a></li></ul></div>
+    </div>
+  </section>
+
+  <section class="follow" id="follow" aria-labelledby="follow-title">
+    <div class="sec">
+      <div class="sec-head"><p>Socials</p><h2 id="follow-title">Follow along</h2></div>
+      <ul class="socials">
+        <li class="social"><a href="https://www.instagram.com/jaydastephens/" rel="noopener"><span class="bg" aria-hidden="true"><img src="assets/photos/hat-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/new/hs-tank-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/photos/sea-hat-480.webp" alt="" loading="lazy" decoding="async"></span><small>Instagram</small><b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></svg>@jaydastephens</b><span>Behind the scenes, on set and in between ↗</span></a></li>
+        <li class="social tiktok"><a href="https://www.tiktok.com/@jaydastephenss" rel="noopener"><span class="bg" aria-hidden="true"><img src="assets/new/bts-phone-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/new/set-night-480.webp" alt="" loading="lazy" decoding="async"></span><small>TikTok</small><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2.5c.4 2.6 2 4.2 4.4 4.4v3.3c-1.6 0-3.1-.5-4.4-1.4v6.4c0 3.5-2.8 6.3-6.3 6.3S4 18.7 4 15.2s2.8-6.3 6.3-6.3c.3 0 .6 0 .9.1v3.4c-.3-.1-.6-.1-.9-.1-1.6 0-2.9 1.3-2.9 2.9s1.3 2.9 2.9 2.9 2.9-1.3 2.9-2.9V2.5h3.4z" fill="currentColor"/></svg>@jaydastephenss</b><span>Short takes and set life ↗</span></a></li>
+        <li class="social imdb"><a href="https://www.imdb.com/name/nm16417214/" rel="noopener"><span class="bg" aria-hidden="true"><img src="assets/posters/every-year-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/posters/tron-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/posters/mr-mafia-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/posters/step-aside-480.webp" alt="" loading="lazy" decoding="async"><img src="assets/posters/tides-480.webp" alt="" loading="lazy" decoding="async"></span><small>IMDb</small><b>Jayda Stephens</b><span>26 screen credits · 1 win &amp; 1 nomination ↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact" aria-labelledby="contact-title">
+  <div class="sec">
+    <div class="sec-head"><p>Representation</p><h2 id="contact-title">Casting &amp; Bookings</h2></div>
+    <div class="tickets">
+      <div class="ticket"><div class="t-main"><h3>Agent</h3><p class="rep-co">The Characters</p><p class="rep-who">Berkley O’Sullivan · Vancouver</p><div class="rep-mails"><a class="rep-go rep-mail" href="mailto:berkley@thecharacters.com"><svg viewBox="0 0 20 16" aria-hidden="true"><rect x="1" y="1" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 2.5 10 9l8-6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>berkley@thecharacters.com</span></a><a class="rep-go rep-mail" href="mailto:caitlin@thecharacters.com"><svg viewBox="0 0 20 16" aria-hidden="true"><rect x="1" y="1" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 2.5 10 9l8-6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>caitlin@thecharacters.com</span></a></div></div><div class="t-stub" aria-hidden="true"><span>Admit one</span></div></div>
+      <div class="ticket"><div class="t-main"><h3>LA Manager</h3><p class="rep-co">Select Management</p><p class="rep-who">Matt Shepley · Los Angeles</p><div class="rep-mails"><a class="rep-go rep-mail" href="mailto:mshepley@select.co"><svg viewBox="0 0 20 16" aria-hidden="true"><rect x="1" y="1" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 2.5 10 9l8-6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>mshepley@select.co</span></a></div></div><div class="t-stub" aria-hidden="true"><span>Admit one</span></div></div>
+      <div class="ticket"><div class="t-main"><h3>Modelling agency</h3><p class="rep-co">Richard's Models</p><p class="rep-who">Vancouver</p><a class="rep-go" href="https://www.richardsmodels.com/divisions/women/portfolios/jayda-stephens" rel="noopener">View her portfolio ↗</a></div><div class="t-stub" aria-hidden="true"><span>Admit one</span></div></div>
+    </div>
+    <p class="more"><span>Height<b>5′9″</b></span><span>Hair<b>Blonde</b></span><span>Eyes<b>Blue</b></span><span>Based in<b>Vancouver</b></span></p>
+    <p class="colophon"><span class="end-card" aria-hidden="true">THE END</span>&copy; 2026 Jayda Stephens<span class="built-by">Built by Harrison Keen, <a href="https://harrisonkeen.tech" rel="noopener">harrisonkeen.tech</a></span></p>
+  </div>
+</footer>
+
+<script>
+  // Hero: her billed roles cycle under the name, like trailer cards
+  (() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const el = document.querySelector('.as span'); if (!el) return;
+    const roles = [['Sierra', 'Tides of Desire'], ['Stella Hart', 'This Time I Choose Mr. Mafia'], ['Ellie', 'Step Aside! The Chairman Is Here']];
+    let i = 0;
+    setTimeout(function next() {
+      el.className = 'out';
+      setTimeout(() => { i = (i + 1) % roles.length; el.innerHTML = `<i>as ${roles[i][0]}</i><small>${roles[i][1]}</small>`; el.className = 'in'; }, 500);
+      setTimeout(next, 3400);
+    }, 4200);
+  })();
+</script>
+<script>
+  /* Sticky menu: appears once the hero is off screen; phones get a Menu button that drops the list down */
+  (() => {
+    const hero = document.querySelector('.hero'), links = document.querySelector('.nav div');
+    const bar = document.createElement('nav');
+    bar.className = 'stick'; bar.setAttribute('aria-label', 'Sections'); bar.inert = true;
+    bar.innerHTML = '<a href="#top" aria-label="Back to top">JS</a><button class="menu" type="button" aria-expanded="false">Menu</button>';
+    const list = links.cloneNode(true); list.className = 'links'; bar.append(list);
+    document.body.append(bar);
+    const btn = bar.querySelector('.menu');
+    const close = () => { bar.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+    btn.addEventListener('click', () => btn.setAttribute('aria-expanded', bar.classList.toggle('open')));
+    list.addEventListener('click', close);
+    bar.firstChild.addEventListener('click', e => { e.preventDefault(); close(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+    new IntersectionObserver(([e]) => {
+      const on = !e.isIntersecting;
+      bar.classList.toggle('on', on); bar.inert = !on; if (!on) close();
+    }).observe(hero);
+    // mark the section you're in
+    const map = new Map([...list.querySelectorAll('a')].map(a => [document.querySelector(a.hash), a]).filter(([el]) => el));
+    const seen = new Set();
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
+      const cur = [...map.keys()].filter(el => seen.has(el)).pop();
+      map.forEach((a, el) => el === cur ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    map.forEach((a, el) => io.observe(el));
+  })();
+</script>
+<script src="assets/jayda.js"></script>
+</body>
+</html>
