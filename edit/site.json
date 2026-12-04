@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "clientNote": "The video at the top of your page and the photo beside your quote are custom-tuned, so they aren't in the editor. If you'd like either changed, just let me know.",
   "slots": [
     {
       "id": "reel-1",
